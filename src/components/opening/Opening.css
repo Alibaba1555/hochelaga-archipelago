@@ -1,0 +1,14 @@
+/* Full-screen layer for the intro page (pages/Opening.flight2.jsx).
+   The rest of this file, the MapLibre intro's styles, is in
+   archive/intro-maplibre/components/opening/Opening.css (Dec 17). */
+.opening-page {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100vh;
+    height: 100dvh;
+    overflow: hidden;
+    background: #f0ebdd;
+    z-index: 10;
+}
+

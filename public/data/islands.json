@@ -1,0 +1,1958 @@
+[
+  {
+    "_id": "6b102b4ae1a18d668e336945",
+    "mapID": "aigle",
+    "identifier": "Eagle Island",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "aigle.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [],
+    "decorationImageID": "bald-eagle.png",
+    "EN": {
+      "name": "Eagle Island",
+      "description": "Eagle Island is one of several islands managed by the Nature Conservancy of Canada in the Hochelaga Archipelago. The island is accessible by canoe or kayak through rentals managed by the environmental education organization GUEPE. A wooden boardwalk allows visitors to experience the island's ecosystems while minimizing disturbance to the habitats. Île Aigle demonstrates how minimal infrastructure can foster public access while preserving the diverse ecological communities of the Hochelaga Archipelago.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Aigle",
+      "description": "L’île Aigle est l’une des nombreuses îles gérées par Conservation de la nature Canada dans l’archipel d’Hochelaga. On peut s’y rendre en canot ou en kayak, grâce à un service de location assuré par l’organisme d’éducation à l’environnement GUEPE. Une passerelle en bois permet aux visiteurs de découvrir les écosystèmes de l’île tout en réduisant au minimum les perturbations causées aux habitats. L’île Aigle illustre comment des infrastructures légères peuvent favoriser l’accès du public tout en préservant la diversité des communautés écologiques de l’archipel d’Hochelaga.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b0707b5eff90303047d0527",
+    "mapID": "annexe",
+    "identifier": "Île Annexe",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "great-egret.png",
+    "EN": {
+      "name": "Île Annexe",
+      "description": "Île Annexe lies in the St. Lawrence River at Repentigny and covers about three hectares. Its small area illustrates the wide range of island sizes in the archipelago.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Annexe",
+      "description": "L’île Annexe se trouve dans le Saint-Laurent, à Repentigny. Elle couvre environ trois hectares. Sa petite superficie illustre la diversité des dimensions des îles de l’archipel.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1860f7e9bf7028517c",
+    "mapID": "avelle",
+    "identifier": "Île Avelle",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Avelle is part of the Îles-Avelle-Wight-et-Hiam ecological reserve in Vaudreuil Bay, in the southern part of Lake of Two Mountains. Their shared protected status highlights the ecological significance of this local island group.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Avelle fait partie de la réserve écologique des Îles-Avelle-Wight-et-Hiam, dans la baie de Vaudreuil, au sud du lac des Deux Montagnes. La protection commune de ces îles souligne l’intérêt écologique de l’archipel à cette échelle locale.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188a7a3b1409eecd76",
+    "mapID": "barwick",
+    "identifier": "Île Barwick",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Barwick is recorded in Montréal, in the island area west of Laval. Its name became official in 2000. The reason for this designation has not been established in the sources consulted.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Barwick est répertoriée sur le territoire de Montréal, dans le secteur des îles à l’ouest de Laval. Son nom est officiel depuis 2000. La raison de cette appellation n’a pas été établie dans les sources consultées.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1884d09ab6462c6e0f",
+    "mapID": "beauregard",
+    "identifier": "Île Beauregard",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Beauregard belongs to the Verchères islands in the St. Lawrence. Covering about 63 hectares, it lies at the western end of the group, separated from Île Marie by the Grande Passée channel. A nature reserve bears its name.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Beauregard appartient aux îles de Verchères, dans le Saint-Laurent. D’une superficie d’environ 63 hectares, elle se trouve à l’ouest de cet ensemble, séparée de l’île Marie par le chenal de la Grande Passée. Une réserve naturelle porte son nom.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18dede20383a37ec4d",
+    "mapID": "beique",
+    "identifier": "Île Béique",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Béique is recorded at Vaudreuil-Dorion. It is distinct from Île Béïque in Lac des Souris in Mauricie. Its local history remains to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Béique est répertoriée à Vaudreuil-Dorion. Il s’agit d’une île distincte de l’île Béïque du lac des Souris, en Mauricie. Son histoire locale reste à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18651a18ccdc03ceb9",
+    "mapID": "bellevue",
+    "identifier": "Île Bellevue",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Bellevue is recorded in the municipality of L’Île-Perrot. Its name has been official since 1968. The Québec place-names commission does not establish the origin of its name.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Bellevue est répertoriée dans la municipalité de L’Île-Perrot. Son nom figure dans la nomenclature officielle depuis 1968. La Commission de toponymie ne précise pas l’origine de cette appellation.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18ac049622f0526cd7",
+    "mapID": "bigras",
+    "identifier": "Île Bigras",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Bigras is recorded in Laval, in the Îles Laval area. Its name became official in 1968. It neighbours Île Pariseau.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Bigras est répertoriée sur le territoire de Laval, dans le secteur des îles Laval. Son nom a été officialisé en 1968. Elle est voisine de l’île Pariseau.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18fb48cc56ab80a7ce",
+    "mapID": "bizard",
+    "identifier": "Île Bizard",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Bizard is one of the main islands of the Hochelaga Archipelago. It contains the Bois-de-l’Île-Bizard natural area, part of Montréal's Grand parc de l'Ouest. Conservation of this territory maintains natural environments within the metropolitan region.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Bizard est l’une des principales îles de l’archipel d’Hochelaga. Elle abrite le Bois-de-l’Île-Bizard, un espace naturel intégré au Grand parc de l’Ouest de Montréal. La conservation de ce territoire permet de maintenir des milieux naturels au sein de la région métropolitaine.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18d45dc033fa4ee987",
+    "mapID": "bois-blanc",
+    "identifier": "Île au Bois Blanc",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île au Bois Blanc is located at Repentigny, near Île aux Cerfeuils. Its name has been official since 1968. The name alone does not establish which vegetation is present today.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île au Bois Blanc se situe à Repentigny, à proximité de l’île aux Cerfeuils. Son nom figure dans la nomenclature officielle depuis 1968. Le nom seul ne permet pas de déterminer la végétation actuelle de l’île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1893f46bcad2658148",
+    "mapID": "bonfoin",
+    "identifier": "Île Bonfoin",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Bonfoin lies in the Rivière des Prairies at the eastern end of Montréal and gives its name to a nature reserve. The Québec place-names commission suggests that its name may recall the quality of hay once harvested there.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Bonfoin est située dans la rivière des Prairies, à l’extrémité est de Montréal. Elle donne son nom à une réserve naturelle. Son appellation pourrait rappeler la qualité du foin que l’on y récoltait autrefois, selon la Commission de toponymie.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18244d093c57ce34d3",
+    "mapID": "bourdon",
+    "identifier": "Île Bourdon",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Bourdon at the mouth of the L’Assomption River is a low-lying island at Repentigny. It was granted to Jean-Baptiste Legardeur de Repentigny in 1672. Its name commemorates Jean Bourdon, an engineer and surveyor of New France.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Bourdon, à l’embouchure de la rivière L’Assomption, est une île basse de Repentigny. Elle a été concédée en 1672 à Jean-Baptiste Legardeur de Repentigny. Son nom rappelle Jean Bourdon, ingénieur et arpenteur de la Nouvelle-France.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b17211715aa4a16770de404",
+    "mapID": "cadieux",
+    "identifier": "Cadieux Island",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Cadieux Island lies in the southwestern part of Lake of Two Mountains, beside Vaudreuil Bay. The island gave its name to the municipality established in 1922. A nineteenth-century document records an earlier form of its name, Île à Cadieu.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Située dans le sud-ouest du lac des Deux Montagnes, l’île Cadieux borde l’anse de Vaudreuil. Elle a donné son nom à la municipalité de L’Île-Cadieux, constituée en 1922. Une ancienne forme du nom, Île à Cadieu, est attestée au XIXe siècle.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1853151f72b0c16437",
+    "mapID": "canards",
+    "identifier": "Île aux Canards",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île aux Canards is recorded at Varennes in the St. Lawrence area. Other Québec islands share its name. The present-day presence of ducks or other specific species has not been verified for this island.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île aux Canards est répertoriée à Varennes dans la région du Saint-Laurent. D’autres îles québécoises portent le même nom. La présence actuelle de canards ou d’autres espèces particulières n’a pas été vérifiée pour cette île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1819e9de4b81474288",
+    "mapID": "cerfeuils",
+    "identifier": "Île aux Cerfeuils",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île aux Cerfeuils neighbours Île au Bois Blanc at Repentigny. An explanation recorded from older residents suggests that the name may refer to chervil, a culinary herb. This is a reported interpretation, not evidence of the island's present-day vegetation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île aux Cerfeuils jouxte l’île au Bois Blanc à Repentigny. Selon une explication recueillie auprès d’anciens habitants, son nom pourrait évoquer le cerfeuil, une plante utilisée en cuisine. Cette origine demeure une hypothèse rapportée, et non une preuve botanique actuelle.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b070813eff90303047d0585",
+    "mapID": "charron",
+    "identifier": "Île Charron",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "charron.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [],
+    "decorationImageID": "copper-red-horse-fish.png",
+    "EN": {
+      "name": "Charron Island",
+      "description": "Charron Island is a gateway island to the Îles-de-Boucherville National Park, a habitat for migratory birds and a favorite spot for hiking and cycling. For years the Island stood at the center of contentious debates over its future, as advocates of development and conservation advanced competing visions for the island. In 1954, Les Entreprises Boucherville purchased Charron and the surrounding islands with plans for a large residential community, but the project ultimately collapsed due to a lack of financing. Development proposals resurfaced in the 1980s and 1990s but were met with strong opposition from citizen groups seeking to protect the islands' forests, wetlands, and wildlife habitats. The Québec government began acquiring land in 1976 with the goal of creating a recreational park, and these efforts culminated in 1984 with the Îles-de-Boucherville National Park.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Charron",
+      "description": "L’île Charron constitue une porte d’entrée vers le parc national des Îles-de-Boucherville; elle sert d’habitat aux oiseaux migrateurs et est un lieu prisé pour la randonnée pédestre et le vélo. Pendant des années, l’île a été au cœur de débats houleux concernant son avenir, les partisans du développement et ceux de la conservation y défendant des visions opposées. En 1954, la société « Les Entreprises Boucherville » a fait l’acquisition de l’île Charron et des îles avoisinantes avec l’intention d’y aménager un vaste complexe résidentiel; toutefois, le projet a fini par avorter faute de financement. Des propositions de développement ont refait surface dans les années 1980 et 1990, mais se sont heurtées à une vive opposition de la part de groupes de citoyens déterminés à protéger les forêts, les milieux humides et les habitats fauniques de ces îles. Le gouvernement du Québec a commencé à acquérir des terrains en 1976 dans le but de créer un parc récréatif; ces démarches ont abouti, en 1984, à la création du parc national des Îles-de-Boucherville.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c181135025304619a26",
+    "mapID": "chats",
+    "identifier": "Île aux Chats",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île aux Chats is recorded in Montréal, in the Rivière des Prairies area. Its name became official in 1968. Other islands in Québec share this name.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île aux Chats est répertoriée sur le territoire de Montréal, dans le secteur de la rivière des Prairies. Son nom a été officialisé en 1968. Il ne faut pas la confondre avec les autres îles québécoises du même nom.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c183e1275ce8503072e",
+    "mapID": "chevres",
+    "identifier": "Goat Island",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Goat Island (Île aux Chèvres) forms part of the Île-aux-Hérons Migratory Bird Sanctuary near the Lachine Rapids. The sanctuary includes several neighbouring islands, illustrating the importance of conserving river habitats as a network.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Chèvres fait partie du refuge d’oiseaux migrateurs de l’Île-aux-Hérons, dans le secteur des rapides de Lachine. La protection s’étend à plusieurs îles voisines, ce qui montre l’importance de considérer ces habitats fluviaux comme un ensemble.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18f9d156a898a1e4ec",
+    "mapID": "claude",
+    "identifier": "Île Claude",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Claude is recorded in the municipality of L’Île-Perrot. Its name has been official since 1968. Further research is needed to establish its history and uses.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Claude est répertoriée dans la municipalité de L’Île-Perrot. Son nom est officiel depuis 1968. Des recherches complémentaires sont nécessaires pour préciser son histoire et ses usages.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c180e094c002f9a6cb3",
+    "mapID": "commune",
+    "identifier": "Île de la Commune",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île de la Commune belongs to Parc national des Îles-de-Boucherville. Its land was used for agriculture, including after a twentieth-century development proposal was abandoned. The park now preserves open environments that reflect this history.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île de la Commune appartient au parc national des Îles-de-Boucherville. Ses terres ont été utilisées à des fins agricoles, notamment après l’abandon d’un projet immobilier au XXe siècle. Le parc conserve aujourd’hui des milieux ouverts qui rappellent cette histoire.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1834ab63e1267bff0b",
+    "mapID": "daoust",
+    "identifier": "Île Daoust",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Daoust is recorded in Notre-Dame-de-l’Île-Perrot, near Île Madore. Its local history and the origin of its name remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Daoust est répertoriée à Notre-Dame-de-l’Île-Perrot, à proximité de l’île Madore. Son histoire locale et l’origine de son nom restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b0664342976fa8f6bd0ccbf",
+    "mapID": "deslauriers",
+    "identifier": "Île Deslauriers",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "deslauriers.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "driveFileId": "seagulls.mp3",
+        "fileName": "seagulls.mp3",
+        "name": {
+          "FR": "",
+          "EN": ""
+        },
+        "kind": "ambient",
+        "volume": 0.8
+      }
+    ],
+    "decorationImageID": "ring-billed-gull.png",
+    "EN": {
+      "name": "Île Deslauriers",
+      "description": "Most of the Ring-billed Gulls seen in Montréal were born on Île Deslauriers, a nesting site for approximately 50,000 gulls. During the breeding season, this protected bird sanctuary functions as a living laboratory for toxicologists including Jonathan Verreault (Université du Québec à Montréal) and Anna Lippold (McGill University), who study the toxins gulls encounter while feeding at the nearby Lachenaie landfill. As Verreault explains, landfills provide birds with a predictable source of food, but also expose them to a mixture of harmful chemicals. For Lippold, research on the island may help inform future environmental regulation. Commercial shipping traffic poses additional threats polluting the water, accelerating erosion, and raising concerns that Île Deslauriers may gradually shrink or disappear.",
+      "enabled": true,
+      "connections": [
+        {
+          "_id": "6b102c5fe1a18d668e336963",
+          "category": "Communities",
+          "name": "Ring-Billed Gulls, Montreal",
+          "description": "Once breeding season ends, the gulls will leave Île Deslauriers and migrate to Montreal and other nearby islands.",
+          "linkedIsland": "6afbc37a6575438c18fdf4fe",
+          "enabled": true
+        },
+        {
+          "_id": "6b102ce5e1a18d668e33696f",
+          "category": "Communities",
+          "name": "Ring-Billed Gulls, Lachine Rapids",
+          "description": "Most of the Ring-billed Gulls visiting the Lachine Rapids were born on Île Deslauriers.",
+          "linkedIsland": "",
+          "enabled": true
+        }
+      ]
+    },
+    "FR": {
+      "name": "Île Deslauriers",
+      "description": "La plupart des goélands à bec cerclé observés à Montréal sont nés sur l’île Deslauriers, un site de nidification qui accueille environ 50 000 individus. Durant la saison de reproduction, ce refuge faunique protégé fait office de laboratoire vivant pour des toxicologues, notamment Jonathan Verreault (Université du Québec à Montréal) et Anna Lippold (Université McGill). Ces chercheurs étudient les toxines auxquelles les goélands sont exposés lorsqu’ils se nourrissent au site d’enfouissement de Lachenaie, situé à proximité. Comme l’explique Jonathan Verreault, les sites d’enfouissement offrent aux oiseaux une source de nourriture prévisible, mais les exposent également à un mélange de substances chimiques nocives. Selon Anna Lippold, les recherches menées sur l’île pourraient contribuer à orienter les futures réglementations environnementales. Par ailleurs, le trafic maritime commercial fait peser des menaces supplémentaires : il pollue l’eau et accélère l’érosion, faisant craindre que l’île Deslauriers ne finisse par rétrécir, voire disparaître.",
+      "enabled": true,
+      "connections": [
+        {
+          "_id": "6b0664342976fa8f6bd0ccc2",
+          "category": "Threat",
+          "name": "Dépotoir",
+          "description": "Les oiseaux se nourissent dans le dépotoir et transportent la pollution avec eux.",
+          "linkedIsland": "",
+          "enabled": true
+        },
+        {
+          "_id": "6b0c5a263514350512894f2d",
+          "category": "Communities",
+          "name": "Goélands",
+          "description": "Ils volent.",
+          "linkedIsland": "6b0707b5eff90303047d052c",
+          "enabled": true
+        },
+        {
+          "_id": "6b0c5a4c3514350512894f76",
+          "category": "Paths",
+          "name": "Goélands",
+          "description": "Vont vers les autres iles pour se nourrir.",
+          "linkedIsland": "6b07084deff90303047d05bb",
+          "enabled": true
+        }
+      ]
+    }
+  },
+  {
+    "_id": "6b172c1825ddd8a9c00f9f8f",
+    "mapID": "diable",
+    "identifier": "Île au Diable",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île au Diable, near Sainte-Catherine, is included in the Île-aux-Hérons Migratory Bird Sanctuary. It is part of a protected network of islands around the Lachine Rapids.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île au Diable, près de Sainte-Catherine, appartient au refuge d’oiseaux migrateurs de l’Île-aux-Hérons. Elle fait partie d’un ensemble d’îles des rapides de Lachine dont la protection dépasse les limites d’une seule île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188b09d307b08bab8a",
+    "mapID": "dixie",
+    "identifier": "Île Dixie",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Dixie is recorded at Dorval on Lake Saint-Louis. Its name has been official since 1968. Further research is needed to establish its local history.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Dixie est répertoriée à Dorval, sur le lac Saint-Louis. Son nom est officiel depuis 1968. Des recherches supplémentaires sont nécessaires pour préciser son histoire locale.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1806be66725cb9aa62",
+    "mapID": "dorval",
+    "identifier": "Île Dorval",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Dorval lies in Lake Saint-Louis off Dorval. It corresponds to the municipality of L’Île-Dorval, distinct from the city of Dorval on the island of Montréal.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Dorval se situe dans le lac Saint-Louis, au large de Dorval. Elle correspond à la municipalité de L’Île-Dorval, distincte de la ville de Dorval sur l’île de Montréal.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188a28bc0582fd5d7b",
+    "mapID": "dowker",
+    "identifier": "Île Dowker",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Dowker, near Île Perrot, was granted alongside that island to François-Marie Perrot by Jean Talon in 1672. The name Dowker appears on a 1940 map and gradually displaced the name Lynch, used in the early twentieth century.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Dowker, près de l’île Perrot, a été concédée avec cette dernière à François-Marie Perrot par Jean Talon en 1672. Le nom Dowker apparaît sur une carte de 1940 et a progressivement remplacé l’appellation Lynch, utilisée au début du XXe siècle.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18fab5d598da19c918",
+    "mapID": "dufault",
+    "identifier": "Île Dufault",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Dufault belongs to the Boucherville islands, west of Île Grosbois in the St. Lawrence. Some maps have also called it Île au Foin, illustrating how multiple names can coexist for the same place.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Dufault appartient aux îles de Boucherville, à l’ouest de l’île Grosbois dans le Saint-Laurent. Certaines cartes l’ont également désignée sous le nom d’île au Foin, un exemple de la coexistence de plusieurs noms pour un même lieu.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18f45cae1059cc6d9a",
+    "mapID": "foin",
+    "identifier": "Île au Foin",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île au Foin in Laval's Rivière des Mille Îles was historically known for its tall grasses, according to the Québec place-names commission. Its name thus preserves a feature of its former vegetation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île au Foin, dans la rivière des Mille Îles à Laval, était autrefois connue pour ses hautes herbes, selon la Commission de toponymie. Ce nom conserve ainsi la mémoire d’un aspect ancien de son paysage végétal.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18ad2ca88e881238fd",
+    "mapID": "gagne",
+    "identifier": "Île Gagné",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Gagné is named in federal navigation documents for the Montréal area, around 45°38′34″ N, 73°36′25″ W. Its local history and habitats remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Gagné est mentionnée dans les documents fédéraux sur la navigation dans la région montréalaise, aux environs de 45°38′34″ N et 73°36′25″ O. Son histoire locale et ses habitats restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18f0628ef55a0c2a61",
+    "mapID": "grosbois",
+    "identifier": "Île Grosbois",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Grosbois belongs to Parc national des Îles-de-Boucherville. It contains a woodland, an archaeological site and a camping area. Its landscape brings traces of human occupation together with nature conservation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Grosbois appartient au parc national des Îles-de-Boucherville. Elle abrite un boisé, un site archéologique et un secteur de camping. Son paysage permet de rapprocher les traces d’occupation humaine et les efforts de conservation de la nature.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b07084deff90303047d05bb",
+    "mapID": "herons",
+    "identifier": "Héron Island",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "canada-goose.png",
+    "EN": {
+      "name": "Heron Island",
+      "description": "Héron Island is a protected area for migratory birds that was established in 1937. The island supports Québec's second-largest colony of Great Blue Herons. In 2002, Hydro-Québec donated the island to the Nature Conservancy of Canada, which now manages it as a protected wildlife reserve. The Island is also home to a small community of seasonal cottagers who have no public services, roads, or ferry connections. Héron Island is an example of a shared habitat, where private seasonal dwellings coexist alongside one of the archipelago’s most important bird sanctuaries.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île aux Hérons",
+      "description": "L’île aux Hérons est une aire protégée pour les oiseaux migrateurs, établie en 1937. Elle abrite la deuxième plus grande colonie de grands hérons du Québec. En 2002, Hydro-Québec a fait don de l’île à Conservation de la nature Canada, qui la gère désormais en tant que réserve faunique protégée. L’île accueille également une petite communauté de villégiateurs saisonniers ; le site est dépourvu de services publics, de routes et de liaisons par traversier. L’île aux Hérons constitue un exemple d’habitat partagé, où des résidences saisonnières privées coexistent avec l’un des plus importants sanctuaires d’oiseaux de l’archipel.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18232a7134cd675c6e",
+    "mapID": "hiam",
+    "identifier": "Île Hiam",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Hiam is part of the Îles-Avelle-Wight-et-Hiam ecological reserve in Vaudreuil Bay, in the southern part of Lake of Two Mountains. Their shared protected status highlights the ecological significance of this local island group.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Hiam fait partie de la réserve écologique des Îles-Avelle-Wight-et-Hiam, dans la baie de Vaudreuil, au sud du lac des Deux Montagnes. La protection commune de ces îles souligne l’intérêt écologique de l’archipel à cette échelle locale.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c185ff3a624ca216540",
+    "mapID": "hog",
+    "identifier": "Île Hog",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Hog is recorded in the municipality of L’Île-Perrot. Its official name retains an English element. The reason for this designation and the island's local history remain to be verified.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Hog est répertoriée dans la municipalité de L’Île-Perrot. Son nom officiel conserve un élément anglais. Les raisons de cette appellation et l’histoire locale de l’île restent à vérifier.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18142b400e5cb2b777",
+    "mapID": "jasmin",
+    "identifier": "Île Jasmin",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Jasmin is named in federal navigation documents for the Montréal area, around 45°29′56″ N, 73°51′26″ W. No island-specific historical information has been confirmed for this entry.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Jasmin est mentionnée dans les documents fédéraux sur la navigation dans la région montréalaise, aux environs de 45°29′56″ N et 73°51′26″ O. Aucune information historique propre à l’île n’a été confirmée pour cette notice.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c180b92781ce377b8ff",
+    "mapID": "jesus",
+    "identifier": "Île Jésus",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Jésus, approximately 34 kilometres long, forms the main territory of Laval. Its name is attested in a grant to the Jesuits in 1636. Urban growth accelerated after 1950, profoundly transforming the landscapes of this major island.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Jésus, longue d’environ 34 kilomètres, constitue le territoire principal de Laval. Son nom est attesté dans une concession aux Jésuites en 1636. L’urbanisation s’est accélérée après 1950, transformant profondément les paysages de cette grande île de l’archipel.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b0708a4eff90303047d05f8",
+    "mapID": "kennedy",
+    "identifier": "Kennedy Island (Milles Iles)",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "eastern-screech-owl.png",
+    "EN": {
+      "name": "Kennedy Island (Milles Iles)",
+      "description": "Map location to be confirmed — Kennedy Island is recorded in Laval, in the Rivière des Mille Îles area. Its name became official in 1968. Its local history remains to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Kennedy Island (Milles Iles)",
+      "description": "Localisation sur la carte à confirmer — L’île Kennedy est répertoriée à Laval, dans le secteur de la rivière des Mille Îles. Son nom a été officialisé en 1968. L’histoire locale de cette île reste à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c183ad005ca4eb187a5",
+    "mapID": "lafontaine",
+    "identifier": "Île Lafontaine",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Lafontaine is recorded at Boucherville in the St. Lawrence island area. Its history, habitats and uses require further research.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Lafontaine est répertoriée à Boucherville, dans le secteur des îles du Saint-Laurent. Son histoire, ses habitats et ses usages nécessitent des recherches complémentaires.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1881df3db9837b670b",
+    "mapID": "lamontagne",
+    "identifier": "Île Lamontagne",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Lamontagne is officially recorded in the municipality of L’Île-Perrot. Additional sources are needed to trace its history and describe its natural environments.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Lamontagne est officiellement répertoriée dans la municipalité de L’Île-Perrot. Des sources supplémentaires sont nécessaires pour retracer son histoire et préciser ses milieux naturels.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188f281154c974016d",
+    "mapID": "lapierre",
+    "identifier": "Île Lapierre",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Lapierre is recorded in Montréal in the Rivière des Prairies area. Its name has been official since 1988. The sources consulted do not establish its history or vegetation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Lapierre est répertoriée sur le territoire de Montréal, dans le secteur de la rivière des Prairies. Son nom est officiel depuis 1988. Les sources consultées ne suffisent pas à préciser son histoire ou sa végétation.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c183221ca1e4ea9c1f2",
+    "mapID": "madore",
+    "identifier": "Île Madore",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Madore is officially recorded at Notre-Dame-de-l’Île-Perrot, in the western part of the Hochelaga Archipelago. Its name origin and former uses remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Madore est officiellement répertoriée à Notre-Dame-de-l’Île-Perrot, dans l’ouest de l’archipel d’Hochelaga. L’origine de son nom et ses usages passés restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18ced46e7f23990617",
+    "mapID": "menard",
+    "identifier": "Île Ménard",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Ménard is officially recorded in Montréal. Further research is needed to establish its local history and habitats.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Ménard est officiellement répertoriée sur le territoire de Montréal. Des recherches complémentaires sont nécessaires pour préciser son histoire locale et ses habitats.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18a47b85ed3d90842a",
+    "mapID": "mercier",
+    "identifier": "Île Mercier",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "sainte-helene.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "driveFileId": "seagulls.mp3",
+        "fileName": "seagulls.mp3",
+        "name": {
+          "FR": "",
+          "EN": ""
+        },
+        "kind": "ambient",
+        "volume": 0.8
+      }
+    ],
+    "decorationImageID": "cedar-waxwing.png",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île Mercier is recorded in Montréal, in the Lake of Two Mountains area. Its name has been official since 1968. Other islands in Québec share the same name.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île Mercier est répertoriée sur le territoire de Montréal, dans le secteur du lac des Deux Montagnes. Son nom est officiel depuis 1968. D’autres îles portent ce nom au Québec.",
+      "enabled": true,
+      "connections": [
+        {
+          "_id": "6b172c18637b1a7dcc167e8f",
+          "category": "Threat",
+          "name": "oil spill",
+          "description": "",
+          "linkedIsland": "6afbc37a6575438c18fdf4fe",
+          "enabled": true
+        }
+      ]
+    }
+  },
+  {
+    "_id": "6b172c1843d235b9303db91b",
+    "mapID": "migneron",
+    "identifier": "Île Migneron",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Migneron is part of a group of islands in the Rivière des Prairies near the northeastern end of Île Jésus. It lies west of Île du Mitan and north of Île du Bois Debout.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Migneron fait partie d’un groupe d’îles de la rivière des Prairies près de l’extrémité nord-est de l’île Jésus. Elle se trouve à l’ouest de l’île du Mitan et au nord de l’île du Bois Debout.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c185f55b5343d623117",
+    "mapID": "mitan",
+    "identifier": "Île Mitan",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île du Mitan lies in the Rivière des Prairies near the northeastern end of Île Jésus, among neighbouring islands including Migneron and du Moulin. Historical maps also used the name Île Macheu, reflecting the evolution of geographical names.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île du Mitan se situe dans la rivière des Prairies, près de l’extrémité nord-est de l’île Jésus, entre plusieurs îles voisines dont Migneron et du Moulin. Les cartes anciennes ont aussi employé le nom Île Macheu, rappelant l’évolution des désignations géographiques.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c183f8bf2978cc8920e",
+    "mapID": "montbrun",
+    "identifier": "Île Montbrun",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Montbrun is a St. Lawrence River island in the Boucherville archipelago. It lies about four kilometres downstream of the Louis-Hippolyte-La Fontaine bridge-tunnel.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Montbrun est une île du Saint-Laurent appartenant à l’archipel de Boucherville. Elle se trouve à environ quatre kilomètres en aval du pont-tunnel Louis-Hippolyte-La Fontaine.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6afbc37a6575438c18fdf4fe",
+    "mapID": "montreal",
+    "identifier": "Montreal",
+    "enabled": true,
+    "images": [],
+    "sounds": [
+      {
+        "driveFileId": "seagulls.mp3",
+        "fileName": "seagulls.mp3",
+        "name": {
+          "FR": "",
+          "EN": ""
+        },
+        "kind": "ambient",
+        "volume": 0.8
+      }
+    ],
+    "decorationImageID": "squirrel.png",
+    "EN": {
+      "name": "Montreal",
+      "description": "The Island of Montréal lies in the Hochelaga Archipelago, between the St. Lawrence River, the Rivière des Prairies and Lake Saint-Louis. Its waterways made it an important meeting place for Indigenous peoples long before European colonization. In 1535, Jacques Cartier visited Hochelaga, a village of the St. Lawrence Iroquoians. The French settlement of Ville-Marie was established in 1642. The Lachine Rapids obstructed navigation upstream until the opening of the Lachine Canal in 1825, which helped Montréal develop into a major commercial and industrial centre. The island’s history illustrates how waterways have shaped settlement, transportation and the transformation of the surrounding archipelago.",
+      "enabled": true,
+      "connections": [
+        {
+          "_id": "6b19812ab8610f5d2eff187e",
+          "category": "",
+          "name": "oil",
+          "description": "today",
+          "linkedIsland": "6b172c18a7ffd53abd9f4e77",
+          "enabled": true
+        }
+      ]
+    },
+    "FR": {
+      "name": "Montreal",
+      "description": "L’île de Montréal fait partie de l’archipel d’Hochelaga, entre le fleuve Saint-Laurent, la rivière des Prairies et le lac Saint-Louis. Ses voies d’eau en faisaient un lieu de rencontre important pour les peuples autochtones bien avant la colonisation européenne. En 1535, Jacques Cartier visite Hochelaga, un village des Iroquoiens du Saint-Laurent. L’établissement français de Ville-Marie est fondé en 1642. Les rapides de Lachine entravent la navigation vers l’amont jusqu’à l’ouverture du canal de Lachine en 1825, qui contribue à faire de Montréal un important centre commercial et industriel. L’histoire de l’île illustre le rôle des voies d’eau dans le peuplement, les transports et la transformation de l’archipel environnant.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188d3ec25a102cbd02",
+    "mapID": "moulin-saint-francois",
+    "identifier": "Île du Moulin de Saint-François",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île du Moulin de Saint-François is an officially recorded islet in Laval, near the eastern end of Île Jésus. Its name became official in 1989. The precise connection to a former mill remains to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île du Moulin de Saint-François est un îlot répertorié à Laval, près de l’extrémité est de l’île Jésus. Son nom a été officialisé en 1989. Le lien précis avec un ancien moulin reste à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18efe84cd55e55eb06",
+    "mapID": "moutons",
+    "identifier": "Île aux Moutons",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Moutons belongs to the Varennes islands northeast of Montréal. According to the Québec place-names commission, its name recalls the sheep once grazed there, a reminder of the agricultural use of St. Lawrence islands.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Moutons appartient aux îles de Varennes, au nord-est de Montréal. Selon la Commission de toponymie, son nom rappelle les troupeaux de moutons que l’on y faisait paître autrefois, témoignant d’un usage agricole des îles du Saint-Laurent.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6afdce6917a4e05c2bf32047",
+    "mapID": "notre-dame",
+    "identifier": "Notre-Dame Island",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "notre-dame.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "driveFileId": "seagulls.mp3",
+        "fileName": "seagulls.mp3",
+        "name": {
+          "FR": "",
+          "EN": ""
+        },
+        "kind": "ambient",
+        "volume": 0.8
+      }
+    ],
+    "decorationImageID": "sumac.png",
+    "EN": {
+      "name": "Notre-Dame Island",
+      "description": "Notre-Dame Island is an artificially constructed island built for Expo 67 using millions of tonnes of rock and soil excavated from three neighboring islands and from the construction of the Montréal Metro system.  Although these three islands - Île Ronde, Île aux Fraises, and Île Moffat, disappeared from the map, traces of them remain. Today three lakes occupy their former locations, creating an inverted landscape in which water marks the absence of land. Since then, the island has been continually repurposed and used for recreational activities. Today the island is home to the Olympic Rowing Basin, the Casino, Jean-Doré Beach, and the Floralies Gardens. As an artificial island, Île Notre-Dame points to the entangled relationships between modernist ambition, environmental transformation, and recreation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Notre-Dame",
+      "description": "L’île Notre-Dame est une île artificielle créée pour l’Expo 67, constituée de millions de tonnes de roches et de terre extraites de trois îles voisines ainsi que des travaux de construction du métro de Montréal. Bien que ces trois îles — l’île Ronde, l’île aux Fraises et l’île Moffat — aient disparu de la carte, il en subsiste des traces. Aujourd’hui, trois lacs occupent leurs anciens emplacements, formant un paysage inversé où l’eau souligne l’absence de terre. Depuis, l’île a fait l’objet de réaménagements successifs et est consacrée à des activités récréatives. Elle abrite désormais le bassin olympique d’aviron, le casino, la plage Jean-Doré et les jardins des Floralies. En tant qu’île artificielle, l’île Notre-Dame témoigne des liens complexes entre ambition moderniste, transformation de l’environnement et loisirs.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18f01b139f9289bcfc",
+    "mapID": "pariseau",
+    "identifier": "Île Pariseau",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Pariseau is located in Laval. Around 1919, brothers Joseph-Honorius and Toussaint-Zéphirin Pariseau acquired the island from the Gohier et Bigras real estate company. Its name preserves this history of ownership.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Pariseau se situe à Laval. Vers 1919, les frères Joseph-Honorius et Toussaint-Zéphirin Pariseau ont acquis cette île de la société immobilière Gohier et Bigras. Son nom conserve la mémoire de cette histoire foncière.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18f6598124ae54ffb4",
+    "mapID": "paton",
+    "identifier": "Île Paton",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Paton is a natural island in the Rivière des Prairies at Laval, linked to Île Du Tremblay by a bridge. It became part of the Havre-des-Îles residential development built between 1972 and 1979, illustrating the residential transformation of islands.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Paton est une île naturelle de la rivière des Prairies, à Laval, reliée à l’île Du Tremblay par un pont. Elle a été intégrée au complexe résidentiel du Havre-des-Îles aménagé entre 1972 et 1979. Elle témoigne de la transformation résidentielle des îles.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18159ead55e368fa64",
+    "mapID": "perrot",
+    "identifier": "Île Perrot",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Perrot marks the separation between Lake of Two Mountains and Lake Saint-Louis west of Montréal. Its name recalls François-Marie Perrot, who received the seigneury in 1672. Four municipalities now share its territory.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Perrot marque la séparation entre le lac des Deux Montagnes et le lac Saint-Louis, à l’ouest de Montréal. Son nom rappelle François-Marie Perrot, à qui la seigneurie a été concédée en 1672. Quatre municipalités se partagent aujourd’hui son territoire.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c185dfb7df918b5e5a5",
+    "mapID": "perry",
+    "identifier": "Île Perry",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Perry is a small island about 250 metres long in the Rivière des Prairies, opposite Laval-des-Rapides. Its location illustrates the presence of smaller islands between the large islands of Montréal and Jésus.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Perry est une petite île d’environ 250 mètres de longueur dans la rivière des Prairies, en face du secteur de Laval-des-Rapides. Sa position rappelle la présence de nombreuses petites terres entre les grandes îles de Montréal et Jésus.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c181323f0780ad19e1a",
+    "mapID": "pierre",
+    "identifier": "Île de Pierre",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île de Pierre is an islet in the Rivière des Prairies, at Laval opposite Montréal's Parc du Moulin-du-Rapide. Its name became official in 1990.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île de Pierre est un îlot de la rivière des Prairies, situé à Laval en face du parc du Moulin-du-Rapide, à Montréal. Son nom a été officialisé en 1990.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18c4b52854109cab2b",
+    "mapID": "pinard",
+    "identifier": "Île à Pinard",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île à Pinard lies among Saint-Pierre, Saint-Jean, Sainte-Marguerite and de la Commune islands in the Boucherville archipelago. It is situated within the national park area, where waterways connect numerous island environments.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île à Pinard se situe dans l’archipel de Boucherville, entre les îles Saint-Pierre, Saint-Jean, Sainte-Marguerite et de la Commune. Elle appartient au secteur du parc national des Îles-de-Boucherville, où les chenaux relient de nombreux milieux insulaires.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c184f7cc1c4caeb8ac4",
+    "mapID": "pins",
+    "identifier": "Île aux Pins",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "An island named Île aux Pins is officially recorded at Vaudreuil-Dorion. The name refers to pines, but its current vegetation has not been verified. Other Québec islands share the name.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Une île aux Pins est officiellement répertoriée à Vaudreuil-Dorion. Le nom évoque les pins, mais la composition actuelle de sa végétation n’a pas été vérifiée. Il existe des homonymes ailleurs au Québec.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c188c3224d07a957981",
+    "mapID": "plaines",
+    "identifier": "Île aux Plaines",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Plaines is recorded in the municipality of L’Île-Perrot. Its name became official in 1968. Detailed historical or ecological information has not been confirmed for this entry.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Plaines est répertoriée dans la municipalité de L’Île-Perrot. Son nom a été officialisé en 1968. Aucune description détaillée de son histoire ou de ses habitats n’a été confirmée pour cette notice.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18dec7cda1cd3de570",
+    "mapID": "pruches",
+    "identifier": "Île aux Pruches",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île aux Pruches is officially recorded in Laval. Its name refers to hemlock, a conifer, but does not establish that the species is currently present on the island.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île aux Pruches est officiellement répertoriée à Laval. Le nom évoque la pruche, un conifère; il ne suffit toutefois pas à établir la présence actuelle de cette espèce sur l’île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18b0700eb986fb7d7b",
+    "mapID": "raisins",
+    "identifier": "Île aux Raisins",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — In Parc national des Îles-de-Boucherville, Île aux Raisins lends its name to a walking route starting at the Grosbois service centre. This places it within the park's network for exploring river environments.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — Dans le parc national des Îles-de-Boucherville, le nom de l’île aux Raisins est associé à un parcours pédestre au départ du centre de services Grosbois. Il permet de situer ce secteur dans le réseau de découverte des milieux fluviaux du parc.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18be6968a2142df7fc",
+    "mapID": "ronde",
+    "identifier": "Île Ronde",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed — Several islands named Île Ronde are recorded in the region, including in Laval and Vaudreuil-Dorion. A former Île Ronde near Île Sainte-Hélène was also joined to it for Expo 67. The mapID location must be confirmed before associating this entry with any of these histories.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer — Plusieurs îles Ronde sont répertoriées dans la région, notamment à Laval et à Vaudreuil-Dorion. Une ancienne île Ronde près de l’île Sainte-Hélène a aussi été intégrée à celle-ci pour l’Expo 67. Il faut confirmer la position du mapID avant de relier cette fiche à l’une de ces histoires.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c187c0757bc207a0709",
+    "mapID": "roussin",
+    "identifier": "Île Roussin",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Roussin is officially recorded in Laval. It is distinct from Île à Roussin near Papineauville. Its local history remains to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Roussin est officiellement répertoriée à Laval. Elle est distincte de l’île à Roussin située près de Papineauville. Son histoire locale reste à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c180955981137659abb",
+    "mapID": "roxboro",
+    "identifier": "Île de Roxboro",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île de Roxboro is listed by the City of Montréal as a public space. It provides a place for relaxation and contact with nature in the Pierrefonds-Roxboro area.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île de Roxboro est un espace public répertorié par la Ville de Montréal. Elle offre un lieu de détente et de contact avec la nature dans le secteur de Pierrefonds-Roxboro.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1861715c5b33d08a04",
+    "mapID": "saint-jean",
+    "identifier": "Île Saint-Jean",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed — An Île Saint-Jean is recorded at Terrebonne, while the Québec place-names commission also mentions an Île Saint-Jean near Île à Pinard in the Boucherville islands. Its coordinates should be checked before assigning a history to the island shown on this map.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer — Une île Saint-Jean est répertoriée à Terrebonne, tandis que la Commission de toponymie mentionne aussi une île Saint-Jean près de l’île à Pinard, dans les îles de Boucherville. Il faut vérifier les coordonnées avant d’attribuer une histoire à l’île représentée sur cette carte.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c182d13dada6d214daa",
+    "mapID": "saint-joseph",
+    "identifier": "Île Saint-Joseph",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Saint-Joseph in Laval forms a Rivière des Mille Îles island group with Île aux Vaches and Île Saint-Pierre. Laval's regional environmental council highlights these islands' role in species dispersal and biodiversity conservation.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Saint-Joseph, à Laval, fait partie d’un ensemble de la rivière des Mille Îles avec les îles aux Vaches et Saint-Pierre. Le Conseil régional de l’environnement de Laval souligne le rôle de ces îles dans la circulation des espèces et la conservation de la biodiversité.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1869207c3f61d63eed",
+    "mapID": "saint-laurent",
+    "identifier": "Île Saint-Laurent",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Saint-Laurent is recorded at Repentigny, in the eastern part of the Hochelaga Archipelago. Its name has been official since 1968.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Saint-Laurent est répertoriée à Repentigny, dans la partie orientale de l’archipel d’Hochelaga. Son nom figure dans la nomenclature officielle depuis 1968.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18236deb3d69c98522",
+    "mapID": "saint-pierre",
+    "identifier": "Île Saint-Pierre",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed because of duplicate place names — Laval's Île Saint-Pierre is part of an island group in the Rivière des Mille Îles important for biodiversity and species dispersal. The mapID must be checked to confirm that it refers to this island.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer en raison des homonymes — L’île Saint-Pierre de Laval fait partie, avec les îles aux Vaches et voisines, d’un ensemble de la rivière des Mille Îles important pour la biodiversité et la circulation des espèces. Il faut confirmer que le mapID désigne bien cette île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b06fd74d246f9a9dafa4d00",
+    "mapID": "sainte-helene",
+    "identifier": "St. Helen's Island",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "sainte-helene.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [
+      {
+        "driveFileId": "seagulls.mp3",
+        "fileName": "seagulls.mp3",
+        "name": {
+          "FR": "",
+          "EN": ""
+        },
+        "kind": "ambient",
+        "volume": 0.8
+      }
+    ],
+    "decorationImageID": "ground-hog.png",
+    "EN": {
+      "name": "St. Helen's Island",
+      "description": "St. Helen's Island is well known as a recreational destination and is home to the Biosphère Environmental Museum, La Ronde Amusement Park, and the Aquatic Complex. Yet the island has a long, layered and often contested history, beginning with thousands of years of Indigenous presence, followed by periods of colonial occupation and urban development. Over time, it has served as a British military fortification, an internment camp during the Second World War, a public park, and the centerpiece of the World’s Fair, Expo 67: Man and His World. In preparation for Expo 67, the island was dramatically enlarged using excavated material from the newly constructed Metro. More than 50 million people visited the islands at the time. Today, remnants of the past mark the island, revealing how water and landscapes are reshaped and repurposed according to changing visions of progress and modernity.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Sainte-Hélène",
+      "description": "L’île Sainte-Hélène est bien connue comme lieu de loisirs ; elle abrite la Biosphère (musée de l’environnement), le parc d’attractions La Ronde et le complexe aquatique. Pourtant, l’île possède une histoire riche, complexe et souvent controversée, qui débute par des millénaires de présence autochtone, suivis de périodes d’occupation coloniale et de développement urbain. Au fil du temps, elle a tour à tour servi de fortification militaire britannique, de camp d’internement durant la Seconde Guerre mondiale, de parc public et de site central de l’Exposition universelle de 1967 (Expo 67) : « Terre des Hommes ». En vue de l’Expo 67, l’île a été considérablement agrandie grâce aux déblais issus de la construction du métro. À l’époque, plus de 50 millions de personnes ont visité les îles. Aujourd’hui, des vestiges du passé parsèment l’île, témoignant de la manière dont l’eau et les paysages sont remodelés et réaffectés au gré des visions changeantes du progrès et de la modernité.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18429de6a66d5a9335",
+    "mapID": "sainte-marguerite",
+    "identifier": "Île Sainte-Marguerite",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Sainte-Marguerite belongs to Parc national des Îles-de-Boucherville. Its name, recorded in documents from 1701, may commemorate Marguerite Boucher, daughter of Pierre Boucher. Today it offers opportunities to discover the park's natural environments.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Sainte-Marguerite appartient au parc national des Îles-de-Boucherville. Son nom, attesté dans des actes de 1701, pourrait rappeler Marguerite Boucher, fille de Pierre Boucher. Elle permet aujourd’hui de découvrir les milieux naturels du parc.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b0707b5eff90303047d052c",
+    "mapID": "sainte-therese",
+    "identifier": "St. Therese Island",
+    "enabled": true,
+    "images": [
+      {
+        "driveFileId": "sainte-therese.jpg",
+        "caption": {
+          "FR": "",
+          "EN": ""
+        }
+      }
+    ],
+    "sounds": [],
+    "decorationImageID": "northern-house-wren.png",
+    "EN": {
+      "name": "St. Therese Island",
+      "description": "St. Therese Island is home to a community of off-grid family cottages, generations of working-class families whose ties to the island go back many years. The cities of Varennes and Montreal plan to transform the island into an ecotourism park, a proposal that has sparked debate over property rights and environmental conservation. Several families have already been evicted from their cottages to make way for the project, raising questions about who benefits from environmental restoration and who bears the costs. Kregg Hetherington, along with students in his Ethnography Lab at Concordia University, have worked with residents to document their long standing connection to the island. At the same time, organizations such as SNAP Québec have been working towards their goal to plant 100,000 trees by 2030 and expand opportunities for ecotourism. The competing visions for the future of Île Sainte-Thérèse demonstrate how environmental conservation, public access, and longstanding community ties are often contentious and mis-aligned.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "Île Sainte-Thérèse",
+      "description": "L’île Sainte-Thérèse abrite une communauté de chalets familiaux non raccordés aux réseaux publics, occupés par des familles issues du milieu ouvrier dont les liens avec l’île remontent à plusieurs générations. Les villes de Varennes et de Montréal prévoient de transformer l’île en parc écotouristique ; une proposition qui a suscité des débats sur les droits de propriété et la préservation de l’environnement. Plusieurs familles ont déjà été expulsées de leurs chalets pour faire place au projet, soulevant des questions quant à savoir qui tire profit de la restauration environnementale et qui en assume les coûts. Kregg Hetherington, accompagné d’étudiants de son laboratoire d’ethnographie à l’Université Concordia, a travaillé avec les résidents afin de documenter leurs liens de longue date avec l’île. Parallèlement, des organisations telles que la SNAP Québec poursuivent l’objectif de planter 100 000 arbres d’ici 2030 et de développer les possibilités d’écotourisme. Ces visions divergentes quant à l’avenir de l’île Sainte-Thérèse illustrent à quel point la préservation de l’environnement, l’accès public et les liens communautaires historiques peuvent être sources de tensions et difficilement conciliables.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18275df6fbd168e08e",
+    "mapID": "sept-soeurs",
+    "identifier": "Les Sept-Sœurs",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Les Sept Sœurs are islets in the Lachine Rapids area. They appear on the federal map of the Île-aux-Hérons Migratory Bird Sanctuary. Their proximity to neighbouring islands illustrates the importance of small islets within a protected river environment.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Les Sept Sœurs sont des îlots du secteur des rapides de Lachine. Ils figurent sur la carte fédérale du refuge d’oiseaux migrateurs de l’Île-aux-Hérons. Leur proximité avec les autres îles rappelle l’importance des petits îlots dans un ensemble fluvial protégé.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c187096849bda3a4112",
+    "mapID": "serre",
+    "identifier": "Île Serre",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Serre is recorded at Repentigny, near the eastern end of Montréal. Its name became official in 1975. Its history and uses remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Serre est répertoriée à Repentigny, près de l’extrémité orientale de Montréal. Son nom a été officialisé en 1975. Son histoire et ses usages restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18837de8e3a4815a0b",
+    "mapID": "soeurs",
+    "identifier": "Île des Sœurs",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Formerly known as Île Saint-Paul, Nuns’ Island takes its name from the Congrégation de Notre-Dame, which acquired the entire island in 1769 and retained the estate for more than two centuries. Its current name preserves this history of land ownership.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Autrefois appelée île Saint-Paul, l’île des Sœurs doit son nom à la Congrégation de Notre-Dame, devenue propriétaire de l’ensemble de l’île en 1769 et ayant conservé ce domaine pendant plus de deux siècles. Le nom actuel témoigne de cette longue histoire foncière.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18a7ffd53abd9f4e77",
+    "mapID": "sunset",
+    "identifier": "Île Sunset",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Sunset is recorded in the Île Perrot area west of Montréal. Its name retains an English designation. The history of this name remains to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Sunset est répertoriée dans le secteur de l’île Perrot, à l’ouest de Montréal. Son nom conserve une appellation anglaise. L’histoire de cette désignation reste à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c181c55a9470d790a5f",
+    "mapID": "tambault",
+    "identifier": "Île à Tambault",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île à Tambault is recorded at Beauharnois, in the Lake Saint-Louis area. Its name has been official since 1968. Its particular history and habitats remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île à Tambault est répertoriée à Beauharnois, dans la région du lac Saint-Louis. Son nom est officiel depuis 1968. Son histoire et ses habitats propres restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18e6235711db273a8e",
+    "mapID": "todd",
+    "identifier": "Île Todd",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Todd is recorded at Vaudreuil-Dorion in the Vaudreuil Bay area. Its name has been official since 1972. The sources consulted do not establish its local history.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Todd est répertoriée à Vaudreuil-Dorion, dans le secteur de la baie de Vaudreuil. Son nom est officiel depuis 1972. Les sources consultées ne précisent pas son histoire locale.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c180c125b0e4e47411e",
+    "mapID": "tourte-blanche",
+    "identifier": "Île Tourte Blanche",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Tourte Blanche is an officially recorded island at Boucherville, in the St. Lawrence island group northeast of Montréal. Further information is needed to describe its history and habitats.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Tourte Blanche est une île officiellement répertoriée à Boucherville, dans l’archipel du Saint-Laurent au nord-est de Montréal. Des informations supplémentaires sont nécessaires pour décrire son histoire et ses habitats.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18be063fe70457a26e",
+    "mapID": "tourtes",
+    "identifier": "Île aux Tourtes",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île aux Tourtes occupies a significant position along waterways west of Montréal. Its archaeological site bears witness to Indigenous presence, including that of the Nipissing people, and to its strategic role in trade during the New France period.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île aux Tourtes occupe une position importante sur les voies navigables à l’ouest de Montréal. Son site archéologique témoigne de la fréquentation autochtone, notamment par les Népissingues, et de son rôle stratégique dans les échanges à l’époque de la Nouvelle-France.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18366b0199c8383f39",
+    "mapID": "tremblay",
+    "identifier": "Île du Tremblay",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Du Tremblay lies in the Rivière des Prairies opposite the Chomedey area of Laval. Bridges connect it to the shore and to Île Paton, illustrating how infrastructure links islands otherwise separated by water.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Du Tremblay est située dans la rivière des Prairies, face au secteur de Chomedey à Laval. Des ponts la relient à la rive et à l’île Paton. Elle illustre comment les infrastructures rapprochent des îles autrement séparées par l’eau.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18dedf7e512cd6ecd2",
+    "mapID": "truie",
+    "identifier": "Île à la Truie",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île à la Truie is recorded at Varennes, in the St. Lawrence area east of Montréal. It lies near Île à l’Aigle. The origin of its name remains to be verified.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île à la Truie est une île répertoriée à Varennes, dans le secteur du Saint-Laurent à l’est de Montréal. Elle se trouve près de l’île à l’Aigle. L’origine de son nom reste à vérifier.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c182c100f7ce817f685",
+    "mapID": "vaches",
+    "identifier": "Île aux Vaches",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Vaches in Laval forms a group of three islands in the Rivière des Mille Îles with Saint-Pierre and Saint-Joseph. Laval's regional environmental council identifies the group as important for wildlife and plant dispersal and for species at risk.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Vaches, à Laval, fait partie d’un ensemble de trois îles de la rivière des Mille Îles avec les îles Saint-Pierre et Saint-Joseph. Le Conseil régional de l’environnement de Laval souligne l’importance de cet ensemble pour les déplacements de la faune et de la flore et pour les espèces à statut précaire.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1884db6484969a8132",
+    "mapID": "varennes",
+    "identifier": "Îles de Varennes",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "According to the Québec place-names commission, the Varennes islands are a group of seven islands in the St. Lawrence northeast of Montréal. Their collective name comes from the city on the south shore and describes a geographical group rather than a single island.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Les îles de Varennes constituent un groupe de sept îles du Saint-Laurent, au nord-est de Montréal, selon la Commission de toponymie. Leur appellation reprend le nom de la ville située sur la rive sud. Ce nom collectif désigne un ensemble géographique plutôt qu’une seule île.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18733d534abd8e8544",
+    "mapID": "veaux",
+    "identifier": "Île aux Veaux",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Veaux is recorded at Beauharnois in the Lake Saint-Louis area. Its name has been official since 1968. The origin of the name and the island's former uses remain to be documented.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Veaux est répertoriée à Beauharnois, dans le secteur du lac Saint-Louis. Son nom est officiel depuis 1968. L’origine précise du nom et les usages passés de l’île restent à documenter.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c1834f481578362d75d",
+    "mapID": "verte",
+    "identifier": "Île Verte",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Map location to be confirmed — Île Verte is recorded in Laval, in the Îles Laval area. Its name became official in 1968, but the Québec place-names commission indicates that its origin is undetermined. It should not be confused with other islands named Île Verte in Québec.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "Localisation sur la carte à confirmer — L’île Verte est répertoriée à Laval, dans le secteur des îles Laval. Son nom est officiel depuis 1968, mais la Commission de toponymie indique que son origine n’a pas été déterminée. Elle ne doit pas être confondue avec les autres îles Verte du Québec.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c181185fcb8c24bd1f9",
+    "mapID": "visitation",
+    "identifier": "Île de la Visitation",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île de la Visitation forms part of a nature park along the Rivière des Prairies. The remains of the Sault-au-Récollet mills, operated between 1726 and 1960, recall the importance of water power in Montréal's early industrial activity.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île de la Visitation fait partie d’un parc-nature qui longe la rivière des Prairies. Les vestiges des moulins de Sault-au-Récollet, exploités de 1726 à 1960, rappellent l’importance de l’énergie hydraulique dans les premières activités industrielles de Montréal.",
+      "enabled": true,
+      "connections": []
+    }
+  },
+  {
+    "_id": "6b172c18eb5e24c5955bc8b7",
+    "mapID": "wight",
+    "identifier": "Île Wight",
+    "enabled": true,
+    "images": [],
+    "sounds": [],
+    "decorationImageID": "",
+    "EN": {
+      "name": "",
+      "description": "Île Wight is part of the Îles-Avelle-Wight-et-Hiam ecological reserve in Vaudreuil Bay, in the southern part of Lake of Two Mountains. Their shared protected status highlights the ecological significance of this local island group.",
+      "enabled": true,
+      "connections": []
+    },
+    "FR": {
+      "name": "",
+      "description": "L’île Wight fait partie de la réserve écologique des Îles-Avelle-Wight-et-Hiam, dans la baie de Vaudreuil, au sud du lac des Deux Montagnes. La protection commune de ces îles souligne l’intérêt écologique de l’archipel à cette échelle locale.",
+      "enabled": true,
+      "connections": []
+    }
+  }
+]

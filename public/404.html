@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Archipel D'Hochelaga</title>
+    <script>
+      // An address the site does not have: go to its first page. On GitHub
+      // Pages that is the first folder of the address (the repository's name).
+      var home = "/" + location.pathname.split("/")[1] + "/";
+      location.replace(location.pathname === home ? "/" : home);
+    </script>
+  </head>
+  <body></body>
+</html>

@@ -1,0 +1,121 @@
+@font-face {
+  font-family: 'Map Guide Fell';
+  src: url('./fonts/IMFeENrm28P.ttf') format('truetype');
+  font-display: swap;
+}
+@font-face {
+  font-family: 'Map Guide Garamond';
+  src: url('./fonts/cormorant-garamond-latin-500-italic.woff2') format('woff2');
+  font-style: italic;
+  font-weight: 500;
+  font-display: swap;
+}
+@property --mg-opening {
+  syntax: '<percentage>';
+  inherits: false;
+  initial-value: 145%;
+}
+
+/* Title cartouche (MapGuide.jsx): shown on the overview, fades out on the
+   first zoom, drag or click and returns with the overview. */
+.mg-cartouche {
+  --mg-ink: #4B4338;
+  --mg-accent: #A25940;
+  --mg-enter: 950ms;
+  --mg-leave: 420ms;
+  position: absolute;
+  top: clamp(16px, 5vh, 56px);
+  left: clamp(16px, 4.5vw, 88px);
+  width: clamp(280px, 23vw, 420px);
+  /* Taller to hold the dial key under the hint. Original: 440 / 214. */
+  aspect-ratio: 440 / 300;
+  container-type: inline-size;
+  pointer-events: none;
+  color: var(--mg-ink);
+  text-align: center;
+  z-index: 1;
+}
+.smp-reading .mg-cartouche { display: none; }
+
+.mg-frame { position: absolute; inset: 0; width: 100%; height: 100%; overflow: visible; }
+.mg-paper { fill: url(#mg-paper-tone); fill-opacity: .78; }
+.mg-line { fill: none; stroke: var(--mg-ink); stroke-linejoin: round; vector-effect: non-scaling-stroke; }
+.mg-line--heavy { stroke-width: 1.5; }
+.mg-line--hair { stroke-width: .6; stroke-opacity: .7; }
+
+.mg-text {
+  position: absolute;
+  /* Original: 15% 8% 14%, before the dial key. */
+  inset: 10.5% 8% 9%;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+}
+.mg-cartouche p, .mg-cartouche h2 { margin: 0; color: inherit; letter-spacing: normal; }
+.mg-kicker {
+  display: flex;
+  align-items: center;
+  gap: 2.4cqw;
+  font: 400 3.4cqw/1.5 'Map Guide Fell', Georgia, serif;
+  text-transform: uppercase;
+  letter-spacing: .32em !important;
+  opacity: .8;
+}
+.mg-kicker > span:not(.mg-kicker-rule) { margin-right: -.32em; }
+.mg-kicker-rule { width: 5cqw; height: 0; border-top: 1px solid currentColor; opacity: .7; }
+.mg-title {
+  margin-top: 2.2cqw !important;
+  font: 400 8cqw/1.05 'Map Guide Fell', Palatino, Georgia, serif;
+  white-space: nowrap;
+}
+.mg-rule { display: block; width: 34%; height: 0; border-top: 1px solid currentColor; opacity: .75; margin: 3cqw 0 2.6cqw; }
+.mg-hint { font: italic 500 4.9cqw/1.25 'Map Guide Garamond', Palatino, Georgia, serif; white-space: nowrap; }
+.mg-word { white-space: nowrap; }
+.mg-letter { display: inline-block; padding-top: .2em; margin-top: -.2em; }
+
+/* Key to the compass dial, under the hint, set like the "explication"
+   table of an old chart: a small-caps heading between rules, then term,
+   dot leaders and meaning on each line. */
+.mg-legend { width: 80%; margin-top: 4.6cqw; }
+.mg-legend-title {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2cqw;
+  font: 400 2.7cqw/1.4 'Map Guide Fell', Georgia, serif;
+  text-transform: uppercase;
+  letter-spacing: .26em !important;
+  opacity: .7;
+}
+.mg-legend-rule { flex: 0 0 4cqw; border-top: 1px solid currentColor; opacity: .7; }
+.mg-legend-list { margin: 1.8cqw 0 0; }
+.mg-legend-row { display: flex; align-items: baseline; gap: 1.2cqw; line-height: 1.35; }
+.mg-legend-row dt { font: italic 500 4cqw 'Map Guide Garamond', Palatino, Georgia, serif; white-space: nowrap; }
+.mg-legend-row dd { margin: 0; font: 400 3.5cqw 'Map Guide Fell', Georgia, serif; white-space: nowrap; }
+.mg-legend-leader { flex: 1; min-width: 3cqw; overflow: hidden; white-space: nowrap; font: 400 3.2cqw 'Map Guide Fell', Georgia, serif; opacity: .45; }
+.mg-legend-leader::before { content: '. . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . .'; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .mg-legend { animation: mg-ink 700ms ease-out 1500ms backwards; }
+  /* Frame inks in first, then the lettering surfaces letter by letter. */
+  .mg-frame { animation: mg-ink 700ms ease-out 150ms backwards; }
+  .mg-rule, .mg-kicker-rule { animation: mg-ink 500ms ease-out 700ms backwards; }
+  .mg-letter {
+    animation: mg-surface var(--mg-enter) ease-out calc(350ms + var(--mg-delay)) backwards;
+    mask-image: radial-gradient(ellipse, black max(0%, calc(var(--mg-opening) - 22%)), transparent max(.1%, var(--mg-opening)));
+  }
+  .mg-hint .mg-letter { animation-delay: calc(900ms + var(--mg-delay)); }
+  .mg-cartouche.is-leaving { animation: mg-leave var(--mg-leave) ease-in forwards; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .mg-cartouche.is-leaving { display: none; }
+}
+@keyframes mg-ink { from { opacity: 0; } }
+@keyframes mg-surface {
+  from { --mg-opening: 0%; opacity: 0; filter: blur(2.4px); }
+  to { --mg-opening: 145%; opacity: 1; filter: blur(0); }
+}
+@keyframes mg-leave {
+  to { opacity: 0; filter: blur(2px); transform: translateY(-4px); }
+}

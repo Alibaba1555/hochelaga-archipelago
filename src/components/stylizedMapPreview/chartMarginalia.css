@@ -1,0 +1,307 @@
+.smp-river-names text { font-family: Georgia, serif; font-style: normal; font-weight: 400; fill: #223f43; stroke: #e6e2ce; stroke-width: 1.15px; stroke-linejoin: round; paint-order: stroke fill; }
+.smp-zooming .smp-river-names { visibility: hidden; }
+@media (prefers-reduced-motion: no-preference) {
+  .smp-river-names { animation: smp-river-appear 280ms ease-out; }
+  @keyframes smp-river-appear { from { opacity: 0; } }
+}
+
+.smp-chart-frame { position: absolute; inset: 0; pointer-events: none; mix-blend-mode: multiply; }
+.smp-neatline { fill: none; stroke: #4b4338; stroke-width: 1; }
+.smp-neatline--inner { stroke-width: .5; }
+
+.smp-chart-menu {
+  position: absolute;
+  right: env(safe-area-inset-right, 0px);
+  bottom: env(safe-area-inset-bottom, 0px);
+  /* x1.08 gives the numerals of the inner detail ring a little more room;
+     x1.22 makes room for the era ring around the page dial (the SVG view grew
+     from 100 to 122 units), so the inner rings keep their size.
+     Original: clamp(220px, 21vw, 300px), then x1.08. */
+  width: calc(clamp(220px, 21vw, 300px) * 1.08 * 1.22);
+  aspect-ratio: 1;
+  color: #4b4338;
+  font-family: 'IM Fell English', Georgia, serif;
+  touch-action: none;
+  user-select: none;
+  -webkit-user-select: none;
+  pointer-events: none;
+  transition: right 480ms cubic-bezier(.3, .7, .2, 1);
+}
+/* While the folio is open, the compass slides down out of the way so it
+   does not cover the island; it comes back when the folio closes.
+   Original: it only moved left, beside the folio. */
+.smp-chart-menu { transition: right 480ms cubic-bezier(.3, .7, .2, 1), transform 520ms cubic-bezier(.3, .7, .2, 1), opacity 360ms ease; }
+.smp-reading .smp-chart-menu { right: var(--folio-width); transform: translateY(105%); opacity: 0; visibility: hidden;
+  transition: right 480ms cubic-bezier(.3, .7, .2, 1), transform 520ms cubic-bezier(.3, .7, .2, 1), opacity 360ms ease, visibility 0s 520ms; }
+@media (prefers-reduced-motion: reduce) { .smp-chart-menu, .smp-reading .smp-chart-menu { transition: none; } }
+.smp-chart-menu svg { display: block; width: 100%; height: 100%; overflow: visible; }
+.smp-dial-face, .smp-dial-ring, .smp-dial-rose { pointer-events: visiblePainted; cursor: grab; }
+.is-turning .smp-dial-face, .is-turning .smp-dial-ring, .is-turning .smp-dial-rose { cursor: grabbing; }
+/* Opaque, since it now covers the inner edge of the era ring. Original: fill-opacity .9. */
+.smp-dial-paper { fill: #cbc5b4; }
+.smp-dial-line { fill: none; stroke: #4b4338; stroke-width: .6; }
+.smp-dial-line--fine { stroke-width: .3; }
+.smp-dial-tick { stroke: #4b4338; stroke-width: .35; stroke-opacity: .8; }
+.smp-dial-hit { fill: transparent; }
+.smp-dial-divider { stroke: #4b4338; stroke-width: .3; stroke-opacity: .6; }
+
+.smp-dial-ring { transition: transform 420ms cubic-bezier(.3, 1.35, .5, 1); }
+.is-turning .smp-dial-ring { transition: none; }
+.smp-dial-slot { cursor: pointer; }
+.smp-dial-label { font-size: 7px; letter-spacing: .1em; fill: #4b4338; fill-opacity: .5; text-anchor: middle; dominant-baseline: central; transition: fill-opacity 260ms ease, fill 260ms ease; }
+.smp-dial-slot.is-selected .smp-dial-label, .smp-dial-slot:hover .smp-dial-label { fill-opacity: 1; }
+
+.smp-rose-dark { fill: #4b4338; fill-opacity: .85; }
+.smp-rose-light { fill: #d9d2bf; stroke: #4b4338; stroke-width: .3; }
+.smp-rose-index { fill: #824d38; }
+.smp-rose-index--light { fill: #d9d2bf; stroke: #824d38; stroke-width: .35; }
+.smp-rose-hub { fill: #cbc5b4; stroke: #4b4338; stroke-width: .6; }
+.smp-dial-star { transform-origin: 0 0; transition: transform 420ms cubic-bezier(.55, 0, .3, 1); }
+.smp-dial-rose { cursor: pointer; }
+.smp-dial-pointer { fill: #824d38; }
+
+.is-leaving .smp-dial-star { transform: rotate(360deg); }
+.is-leaving .smp-dial-slot.is-selected .smp-dial-label { fill: #824d38; }
+
+.smp-dial-open {
+  position: absolute;
+  right: 0;
+  bottom: 0;
+  /* Same size as before the era ring (36% of the old dial). */
+  width: 29.5%;
+  height: 29.5%;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  border-radius: 100% 0 0 0;
+  background: none;
+  cursor: pointer;
+  pointer-events: auto;
+}
+.smp-dial-open:focus-visible { outline: 2px dotted #704e37; outline-offset: -4px; }
+.smp-dial-status { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+
+/* Reading window: a fixed recessed opening at the pointer. */
+.smp-dial-window-paper { fill: #ddd5c0; }
+.smp-dial-window { pointer-events: visiblePainted; cursor: pointer; }
+.smp-dial-window-hit { fill: transparent; }
+.smp-dial-window-rim { fill: none; stroke: #4b4338; stroke-width: .7; stroke-linejoin: round; }
+.smp-dial-window-rim--inner { stroke-width: .3; stroke-opacity: .6; }
+.smp-dial-window-paper { transition: fill 200ms ease; }
+.smp-chart-menu:has(.smp-dial-window:hover) .smp-dial-window-paper,
+.smp-chart-menu:has(.smp-dial-cartouche:not(.smp-lang-switch):hover) .smp-dial-window-paper { fill: #e8e0cb; }
+.smp-chart-menu:has(.smp-dial-window:hover) .smp-dial-slot.is-selected .smp-dial-label,
+.smp-chart-menu:has(.smp-dial-cartouche:not(.smp-lang-switch):hover) .smp-dial-slot.is-selected .smp-dial-label { fill: #824d38; }
+.smp-dial-slot.is-selected .smp-dial-label { fill: #3b3127; }
+
+/* Cartouche on the bottom neatline (double rule at 8px / 12px from the edge),
+   just left of where the frame meets the dial. */
+.smp-dial-cartouche {
+  position: absolute;
+  /* The dial's outer edge is now at about 113.6 of 122 units (93%). Original: 98%. */
+  right: calc(93% + 18px);
+  bottom: -2px;
+  display: inline-flex;
+  align-items: baseline;
+  gap: .45em;
+  margin: 0;
+  padding: 3px 12px 4px;
+  color: #3b3127;
+  font: 15px/1.1 'IM Fell English', Georgia, serif;
+  letter-spacing: .04em;
+  white-space: nowrap;
+  background: #cbc5b4;
+  border: 1px solid #4b4338;
+  box-shadow: inset 0 0 0 2px #cbc5b4, inset 0 0 0 2.5px rgba(75, 67, 56, .6);
+  cursor: pointer;
+  pointer-events: auto;
+  transition: color 200ms ease, background 200ms ease;
+}
+.smp-dial-cartouche-sep { opacity: .55; }
+.smp-dial-cartouche-open { font-style: italic; }
+.smp-dial-cartouche:hover { color: #824d38; background: #d6cfbc; }
+.smp-dial-cartouche:focus-visible { outline: 2px dotted #704e37; outline-offset: 2px; }
+@media (prefers-reduced-motion: no-preference) {
+  .smp-dial-cartouche-page { animation: smp-cartouche-page 380ms ease-out 200ms backwards; }
+  @keyframes smp-cartouche-page { from { opacity: 0; filter: blur(1.6px); } }
+  .smp-dial-cartouche.is-leaving { transition: opacity 380ms ease-in; opacity: 0; }
+}
+
+/* The cartouche as the French / English switch (Dec 7): the language in use
+   in ink, the other one lighter until hovered. */
+.smp-lang-switch { cursor: default; }
+.smp-lang-switch:hover { color: #3b3127; background: #cbc5b4; }
+.smp-lang-item { display: inline-flex; align-items: baseline; gap: .45em; }
+.smp-lang-switch button {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: #8a8070;
+  font: inherit;
+  letter-spacing: inherit;
+  cursor: pointer;
+  transition: color 160ms ease;
+}
+.smp-lang-switch button:hover { color: #824d38; }
+.smp-lang-switch button[aria-pressed=true] { color: #3b3127; cursor: default; }
+.smp-lang-switch button:focus-visible { outline: 2px dotted #704e37; outline-offset: 2px; }
+.smp-lang-short { display: none; }
+
+@media (max-width: 600px) {
+  .smp-chart-menu { width: calc(196px * 1.08 * 1.22); }
+  .smp-lang-switch .smp-lang-long { display: none; }
+  .smp-lang-switch .smp-lang-short { display: inline; }
+  .smp-lang-switch .smp-dial-cartouche-sep { display: inline; }
+  .smp-dial-cartouche { font-size: 13px; padding: 3px 9px 4px; }
+  .smp-dial-cartouche-page, .smp-dial-cartouche-sep { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .smp-dial-ring, .smp-dial-star, .smp-dial-label { transition: none; }
+}
+
+/* Inner ring: level of detail for island names (ChartMarginalia.jsx, TierRing). */
+.smp-tier-ring { pointer-events: visiblePainted; cursor: grab; outline: none; }
+.smp-tier-ring.is-turning { cursor: grabbing; }
+.smp-tier-band { transition: transform 420ms cubic-bezier(.3, 1.35, .5, 1); }
+.smp-tier-ring.is-turning .smp-tier-band { transition: none; }
+/* Opaque, since it now covers the edge of the page dial. Original: fill-opacity .92. */
+.smp-tier-paper { fill: #d3cdbd; fill-rule: evenodd; }
+.smp-tier-shadow { fill: none; stroke: #2e271f; stroke-opacity: .22; stroke-width: 2.4; filter: blur(1.1px); pointer-events: none; }
+.smp-tier-slot { cursor: pointer; }
+.smp-tier-label { font-size: 7px; letter-spacing: .08em; fill: #4b4338; fill-opacity: .5; text-anchor: middle; dominant-baseline: central; transition: fill-opacity 260ms ease, fill 260ms ease; }
+.smp-tier-slot:hover .smp-tier-label { fill-opacity: .85; }
+.smp-tier-slot.is-selected .smp-tier-label { fill: #3b3127; fill-opacity: 1; }
+.smp-tier-window { fill: none; stroke: #4b4338; stroke-width: .5; pointer-events: none; }
+.smp-tier-ring:focus-visible .smp-tier-window { stroke: #824d38; stroke-width: .9; }
+@media (prefers-reduced-motion: reduce) { .smp-tier-band { transition: none; } }
+
+/* Outer ring: the chart's era (ChartMarginalia.jsx, EraRing). */
+.smp-era-ring { pointer-events: visiblePainted; cursor: grab; outline: none; }
+.smp-era-ring.is-turning { cursor: grabbing; }
+.smp-era-band { transition: transform 420ms cubic-bezier(.3, 1.35, .5, 1); }
+.smp-era-ring.is-turning .smp-era-band { transition: none; }
+/* Opaque, since it now covers the rim of the page dial. Original: fill-opacity .92. */
+.smp-era-paper { fill: #c4bea9; fill-rule: evenodd; }
+.smp-era-slot { cursor: pointer; }
+/* Tighter tracking than the other rings so long era names fit the window. Original: .1em. */
+.smp-era-label { font-size: 7px; letter-spacing: .06em; fill: #4b4338; fill-opacity: .5; text-anchor: middle; dominant-baseline: central; transition: fill-opacity 260ms ease, fill 260ms ease; }
+.smp-era-slot:hover .smp-era-label { fill-opacity: .85; }
+.smp-era-slot.is-selected .smp-era-label { fill: #3b3127; fill-opacity: 1; }
+.smp-era-window { fill: none; stroke: #4b4338; stroke-width: .6; pointer-events: none; }
+.smp-era-ring:focus-visible .smp-era-window { stroke: #824d38; stroke-width: 1; }
+@media (prefers-reduced-motion: reduce) { .smp-era-band { transition: none; } }
+
+/* ---------- The fold to and from the credits page (Dec 8) ---------- */
+/* The picture of the map's opening view, laid exactly over the live map
+   (foldMap.js coverBoxes): fading in before leaving for the credits, and
+   shown at once, then fading out, on the way back. */
+.smp-fold-cover { position: fixed; inset: 0; z-index: 1000; overflow: hidden; pointer-events: none; opacity: 0; }
+.smp-fold-cover img { position: absolute; max-width: none; }
+.smp-fold-cover.is-in { opacity: 1; transition: opacity .35s ease .5s; }
+.smp-fold-cover.is-shown { opacity: 1; }
+.smp-fold-cover.is-out { opacity: 0; transition: opacity .5s ease; }
+
+/* ---------- Island search on the inner ring (Dec 15, ChartMarginalia.jsx IslandSearch) ----------
+   The band where the numerals I-V were; clicked, the ring keyboard unfolds
+   around the compass and the band becomes a wheel of island names. */
+.smp-search-band { pointer-events: visiblePainted; cursor: pointer; outline: none; }
+.smp-search.is-open .smp-search-band { cursor: default; }
+.smp-search-band:focus-visible .smp-tier-window { stroke: #824d38; stroke-width: .9; }
+.smp-search-ticks { }
+.smp-search-hint { font-size: 5.6px; letter-spacing: .08em; fill: #4b4338; fill-opacity: .78; text-anchor: middle; dominant-baseline: central; font-style: italic; }
+.smp-search-band:hover .smp-search-hint { fill: #824d38; fill-opacity: 1; }
+.smp-search-none { fill: #824d38; fill-opacity: 1; }
+/* The printer's hand (it replaced a magnifying-glass lens). */
+.smp-search-hand path { stroke: #4b4338; stroke-width: .38; stroke-linejoin: round; stroke-linecap: round; }
+.smp-search-hand-body, .smp-search-hand-cuff { fill: #e2dbc7; }
+.smp-search-hand-line { fill: none; stroke-width: .28 !important; }
+.smp-search-band:hover .smp-search-hand path { stroke: #824d38; }
+.smp-search-bead { fill: #4b4338; fill-opacity: .55; pointer-events: none; }
+.smp-search-plaque { fill: #d3cdbd; pointer-events: none; }
+/* The face turns away down the band when the search opens; the plate with
+   the hints turns in from the other side after it. They pass off screen
+   (the band's visible quarter is 180-270 degrees). */
+.smp-search-face { transition: transform 420ms cubic-bezier(.5, 0, .75, .4), visibility 0s; }
+.smp-search.is-open .smp-search-face { transform: rotate(-95deg); visibility: hidden; transition: transform 420ms cubic-bezier(.5, 0, .75, .4), visibility 0s 420ms; }
+.smp-search.is-open .smp-search-face { pointer-events: none; }
+.smp-search-plate { transform: rotate(95deg); visibility: hidden; pointer-events: none; transition: transform 380ms cubic-bezier(.5, 0, .75, .4), visibility 0s 380ms; }
+.smp-search.is-open .smp-search-plate { transform: rotate(0deg); visibility: visible; transition: transform 560ms cubic-bezier(.25, 1.3, .5, 1) 260ms, visibility 0s 260ms; }
+/* A match chosen: the plate turns back out the way it came, showing the names. */
+.smp-search.is-open .smp-search-plate.is-away { transform: rotate(95deg); visibility: hidden; transition: transform 300ms cubic-bezier(.5, 0, .75, .4), visibility 0s 300ms; }
+.smp-search-face, .smp-search-plate { transform-origin: 0 0; }
+.smp-search-window-inner { stroke-width: .3; stroke-opacity: .75; }
+.smp-search-finial { fill: #824d38; stroke: #4b4338; stroke-width: .3; pointer-events: none; }
+.smp-search-name { cursor: pointer; }
+.smp-search-name text { letter-spacing: .04em; fill: #4b4338; fill-opacity: .38; text-anchor: middle; dominant-baseline: central; transition: fill 200ms ease, fill-opacity 200ms ease; }
+.smp-search-name.is-match text { fill-opacity: .62; }
+.smp-search-name.is-chosen text { fill: #3b3127; fill-opacity: 1; }
+.smp-search-name.is-chosen:hover text { fill: #824d38; }
+.smp-search-count { font-size: 3.6px; letter-spacing: .06em; fill: #4b4338; fill-opacity: .7; text-anchor: middle; dominant-baseline: central; pointer-events: none; }
+/* What has been typed, where the rose was; the rose fades while searching. */
+/* While searching, the rose spins away and the printer's plate turns in over
+   it. Original: the rose faded to .14. */
+/* Opening, the rose spins first and the plate turns in after it (330ms, once the rose is out of view);
+   closing, the plate turns out first and the rose spins back after it. */
+.smp-dial-rose { transition: transform 760ms cubic-bezier(.3, 1.25, .5, 1) 300ms; }
+.is-searching .smp-dial-rose { transform: rotate(-225deg); pointer-events: none; transition-duration: 620ms; transition-delay: 0ms; transition-timing-function: cubic-bezier(.4, .9, .45, 1.08); }
+.smp-search-ghost { pointer-events: none; }
+.is-searching .smp-dial-open { pointer-events: none; }
+/* The telegraph printer: the query stamped on a paper tape that feeds round. */
+.smp-tumbler-rivet { fill: #b7ad96; stroke: #4b4338; stroke-width: .35; }
+.smp-printer-cover { fill: #b9af98; stroke: #4b4338; stroke-width: .4; }
+.smp-printer-reel circle { fill: #a99f88; stroke: #4b4338; stroke-width: .35; }
+.smp-printer-reel path { stroke: #4b4338; stroke-width: .5; stroke-linecap: round; }
+.smp-printer-hub { fill: #b9af98; stroke: #4b4338; stroke-width: .4; }
+.smp-printer-slot { stroke: #4b4338; stroke-width: .5; stroke-linecap: round; }
+.smp-tape-groove { fill: #a99f88; stroke: #4b4338; stroke-width: .3; }
+.smp-tape { transition: transform 200ms cubic-bezier(.3, 1.5, .55, 1); }
+.smp-tape-paper { fill: #f1ebd9; }
+.smp-tape-edge { fill: none; stroke: #6d6253; stroke-width: .25; }
+.smp-tape-hole { fill: #8f846d; }
+.smp-tape-glyph { font-size: 6.2px; letter-spacing: 0; fill: #2c241c; text-anchor: middle; dominant-baseline: central; font-weight: 600; }
+.smp-tape-caret { stroke: #824d38; stroke-width: .7; animation: smp-tape-wait 1s steps(1) infinite; }
+@keyframes smp-tape-wait { 50% { stroke-opacity: 0; } }
+.smp-printer-bridge { fill: #b9af98; stroke: #4b4338; stroke-width: .35; }
+.smp-printer-arm { stroke: #4b4338; stroke-width: 1.1; stroke-linecap: round; }
+.smp-printer-face { fill: #6d6253; stroke: #2e271f; stroke-width: .3; }
+.smp-printer-hammer.is-striking { animation: smp-strike 170ms ease-out; }
+@keyframes smp-strike { 35% { transform: translate(-2.6px, 0); } }
+
+@media (prefers-reduced-motion: no-preference) {
+  .smp-search-none { animation: smp-search-shake 360ms ease-out; transform-box: fill-box; transform-origin: center; }
+  @keyframes smp-search-shake { 20% { transform: rotate(-2.4deg); } 45% { transform: rotate(2deg); } 70% { transform: rotate(-1.2deg); } }
+}
+
+/* The ring keyboard: three quarter-ring tracks laid over the page dial and
+   the era ring while searching (ChartMarginalia.jsx KEY_TRACKS). They turn
+   in from off screen like the rings of a combination lock, outer first,
+   alternately from above and below, pass their stop a little and settle
+   back; closing, they turn out the way they came, inner first. */
+.smp-keyboard { visibility: hidden; pointer-events: none; transition: visibility 0s 560ms; }
+.is-searching .smp-keyboard { visibility: visible; pointer-events: visiblePainted; transition: visibility 0s; }
+.smp-key-track { transform: rotate(var(--from)); transition: transform 380ms cubic-bezier(.55, 0, .85, .45) var(--out); }
+.is-searching .smp-key-track { transform: rotate(0deg); transition: transform 620ms cubic-bezier(.2, 1.32, .42, 1) var(--in); }
+.smp-key-track-shadow { fill: #2e271f; fill-opacity: .2; filter: blur(1px); }
+.smp-key-track-plate { fill: #cfc8b6; }
+.smp-key { cursor: pointer; outline: none; }
+.smp-key-face { fill: #e2dbc7; stroke: #4b4338; stroke-width: .35; stroke-opacity: .7; transition: fill 120ms ease; }
+.smp-key-label { font-size: 7.2px; fill: #3b3127; text-anchor: middle; dominant-baseline: central; pointer-events: none; transition: fill 120ms ease; }
+.smp-key--back .smp-key-label, .smp-key--close .smp-key-label { font-family: Georgia, serif; font-size: 6.4px; }
+.smp-key:hover .smp-key-face { fill: #ede6d3; }
+.smp-key:hover .smp-key-label { fill: #824d38; }
+.smp-key:focus-visible .smp-key-face { stroke: #824d38; stroke-width: .9; stroke-opacity: 1; }
+/* Pressed: the key goes down into its track. */
+.smp-key.is-pressed .smp-key-face, .smp-key:active .smp-key-face { fill: #bdb39b; }
+.smp-key.is-pressed .smp-key-label, .smp-key:active .smp-key-label { fill: #824d38; }
+/* The era pointer is under the keyboard while it is out. */
+.smp-dial-pointer { transition: opacity 200ms ease; }
+.is-searching .smp-dial-pointer { opacity: 0; }
+@media (prefers-reduced-motion: reduce) {
+  .smp-key-track, .is-searching .smp-key-track, .smp-search-ticks { transition: none; }
+  .smp-tape, .smp-printer-hammer.is-striking, .smp-dial-rose, .smp-search-face, .smp-search-plate { transition: none !important; animation: none; }
+}
+/* The language plate on the neatline steps aside while the keyboard is out
+   (the A and N keys come down to it on smaller screens). */
+.smp-lang-switch { transition: color 200ms ease, background 200ms ease, opacity 220ms ease; }
+.is-searching .smp-lang-switch { opacity: 0; pointer-events: none; }
