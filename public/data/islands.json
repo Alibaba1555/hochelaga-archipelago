@@ -2,7 +2,6 @@
   {
     "_id": "6b102b4ae1a18d668e336945",
     "mapID": "aigle",
-    "identifier": "Eagle Island",
     "enabled": true,
     "images": [
       {
@@ -31,7 +30,6 @@
   {
     "_id": "6b0707b5eff90303047d0527",
     "mapID": "annexe",
-    "identifier": "Île Annexe",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -52,7 +50,6 @@
   {
     "_id": "6b172c1860f7e9bf7028517c",
     "mapID": "avelle",
-    "identifier": "Île Avelle",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -73,7 +70,6 @@
   {
     "_id": "6b172c188a7a3b1409eecd76",
     "mapID": "barwick",
-    "identifier": "Île Barwick",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -94,7 +90,6 @@
   {
     "_id": "6b172c1884d09ab6462c6e0f",
     "mapID": "beauregard",
-    "identifier": "Île Beauregard",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -115,7 +110,6 @@
   {
     "_id": "6b172c18dede20383a37ec4d",
     "mapID": "beique",
-    "identifier": "Île Béique",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -136,7 +130,6 @@
   {
     "_id": "6b172c18651a18ccdc03ceb9",
     "mapID": "bellevue",
-    "identifier": "Île Bellevue",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -157,7 +150,6 @@
   {
     "_id": "6b172c18ac049622f0526cd7",
     "mapID": "bigras",
-    "identifier": "Île Bigras",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -178,7 +170,6 @@
   {
     "_id": "6b172c18fb48cc56ab80a7ce",
     "mapID": "bizard",
-    "identifier": "Île Bizard",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -199,7 +190,6 @@
   {
     "_id": "6b172c18d45dc033fa4ee987",
     "mapID": "bois-blanc",
-    "identifier": "Île au Bois Blanc",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -220,7 +210,6 @@
   {
     "_id": "6b172c1893f46bcad2658148",
     "mapID": "bonfoin",
-    "identifier": "Île Bonfoin",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -241,7 +230,6 @@
   {
     "_id": "6b172c18244d093c57ce34d3",
     "mapID": "bourdon",
-    "identifier": "Île Bourdon",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -262,7 +250,6 @@
   {
     "_id": "6b17211715aa4a16770de404",
     "mapID": "cadieux",
-    "identifier": "Cadieux Island",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -283,7 +270,6 @@
   {
     "_id": "6b172c1853151f72b0c16437",
     "mapID": "canards",
-    "identifier": "Île aux Canards",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -304,7 +290,6 @@
   {
     "_id": "6b172c1819e9de4b81474288",
     "mapID": "cerfeuils",
-    "identifier": "Île aux Cerfeuils",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -325,7 +310,6 @@
   {
     "_id": "6b070813eff90303047d0585",
     "mapID": "charron",
-    "identifier": "Île Charron",
     "enabled": true,
     "images": [
       {
@@ -354,7 +338,6 @@
   {
     "_id": "6b172c181135025304619a26",
     "mapID": "chats",
-    "identifier": "Île aux Chats",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -375,20 +358,19 @@
   {
     "_id": "6b172c183e1275ce8503072e",
     "mapID": "chevres",
-    "identifier": "Goat Island",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Goat Island (Île aux Chèvres) forms part of the Île-aux-Hérons Migratory Bird Sanctuary near the Lachine Rapids. The sanctuary includes several neighbouring islands, illustrating the importance of conserving river habitats as a network.",
+      "description": "Goat Island (Île aux Chèvres) forms part of the Île-aux-Hérons Migratory Bird Sanctuary near the Lachine Rapids. The sanctuary includes several neighbouring islands, illustrating the importance of conserving river habitats as a network.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Chèvres fait partie du refuge d’oiseaux migrateurs de l’Île-aux-Hérons, dans le secteur des rapides de Lachine. La protection s’étend à plusieurs îles voisines, ce qui montre l’importance de considérer ces habitats fluviaux comme un ensemble.",
+      "description": "L’île aux Chèvres fait partie du refuge d’oiseaux migrateurs de l’Île-aux-Hérons, dans le secteur des rapides de Lachine. La protection s’étend à plusieurs îles voisines, ce qui montre l’importance de considérer ces habitats fluviaux comme un ensemble.",
       "enabled": true,
       "connections": []
     }
@@ -396,7 +378,6 @@
   {
     "_id": "6b172c18f9d156a898a1e4ec",
     "mapID": "claude",
-    "identifier": "Île Claude",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -417,7 +398,6 @@
   {
     "_id": "6b172c180e094c002f9a6cb3",
     "mapID": "commune",
-    "identifier": "Île de la Commune",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -438,7 +418,6 @@
   {
     "_id": "6b172c1834ab63e1267bff0b",
     "mapID": "daoust",
-    "identifier": "Île Daoust",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -459,7 +438,6 @@
   {
     "_id": "6b0664342976fa8f6bd0ccbf",
     "mapID": "deslauriers",
-    "identifier": "Île Deslauriers",
     "enabled": true,
     "images": [
       {
@@ -475,8 +453,8 @@
         "driveFileId": "seagulls.mp3",
         "fileName": "seagulls.mp3",
         "name": {
-          "FR": "",
-          "EN": ""
+          "FR": "Goélands",
+          "EN": "Seagulls"
         },
         "kind": "ambient",
         "volume": 0.8
@@ -515,23 +493,15 @@
           "_id": "6b0664342976fa8f6bd0ccc2",
           "category": "Threat",
           "name": "Dépotoir",
-          "description": "Les oiseaux se nourissent dans le dépotoir et transportent la pollution avec eux.",
+          "description": "Les oiseaux se nourrissent dans le dépotoir et transportent la pollution avec eux.",
           "linkedIsland": "",
-          "enabled": true
-        },
-        {
-          "_id": "6b0c5a263514350512894f2d",
-          "category": "Communities",
-          "name": "Goélands",
-          "description": "Ils volent.",
-          "linkedIsland": "6b0707b5eff90303047d052c",
           "enabled": true
         },
         {
           "_id": "6b0c5a4c3514350512894f76",
           "category": "Paths",
           "name": "Goélands",
-          "description": "Vont vers les autres iles pour se nourrir.",
+          "description": "Vont vers les autres îles pour se nourrir.",
           "linkedIsland": "6b07084deff90303047d05bb",
           "enabled": true
         }
@@ -541,20 +511,19 @@
   {
     "_id": "6b172c1825ddd8a9c00f9f8f",
     "mapID": "diable",
-    "identifier": "Île au Diable",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île au Diable, near Sainte-Catherine, is included in the Île-aux-Hérons Migratory Bird Sanctuary. It is part of a protected network of islands around the Lachine Rapids.",
+      "description": "Île au Diable, near Sainte-Catherine, is included in the Île-aux-Hérons Migratory Bird Sanctuary. It is part of a protected network of islands around the Lachine Rapids.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île au Diable, près de Sainte-Catherine, appartient au refuge d’oiseaux migrateurs de l’Île-aux-Hérons. Elle fait partie d’un ensemble d’îles des rapides de Lachine dont la protection dépasse les limites d’une seule île.",
+      "description": "L’île au Diable, près de Sainte-Catherine, appartient au refuge d’oiseaux migrateurs de l’Île-aux-Hérons. Elle fait partie d’un ensemble d’îles des rapides de Lachine dont la protection dépasse les limites d’une seule île.",
       "enabled": true,
       "connections": []
     }
@@ -562,7 +531,6 @@
   {
     "_id": "6b172c188b09d307b08bab8a",
     "mapID": "dixie",
-    "identifier": "Île Dixie",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -583,7 +551,6 @@
   {
     "_id": "6b172c1806be66725cb9aa62",
     "mapID": "dorval",
-    "identifier": "Île Dorval",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -604,7 +571,6 @@
   {
     "_id": "6b172c188a28bc0582fd5d7b",
     "mapID": "dowker",
-    "identifier": "Île Dowker",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -625,7 +591,6 @@
   {
     "_id": "6b172c18fab5d598da19c918",
     "mapID": "dufault",
-    "identifier": "Île Dufault",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -646,20 +611,19 @@
   {
     "_id": "6b172c18f45cae1059cc6d9a",
     "mapID": "foin",
-    "identifier": "Île au Foin",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île au Foin in Laval's Rivière des Mille Îles was historically known for its tall grasses, according to the Québec place-names commission. Its name thus preserves a feature of its former vegetation.",
+      "description": "Île au Foin in Laval's Rivière des Mille Îles was historically known for its tall grasses, according to the Québec place-names commission. Its name thus preserves a feature of its former vegetation.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île au Foin, dans la rivière des Mille Îles à Laval, était autrefois connue pour ses hautes herbes, selon la Commission de toponymie. Ce nom conserve ainsi la mémoire d’un aspect ancien de son paysage végétal.",
+      "description": "L’île au Foin, dans la rivière des Mille Îles à Laval, était autrefois connue pour ses hautes herbes, selon la Commission de toponymie. Ce nom conserve ainsi la mémoire d’un aspect ancien de son paysage végétal.",
       "enabled": true,
       "connections": []
     }
@@ -667,7 +631,6 @@
   {
     "_id": "6b172c18ad2ca88e881238fd",
     "mapID": "gagne",
-    "identifier": "Île Gagné",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -688,7 +651,6 @@
   {
     "_id": "6b172c18f0628ef55a0c2a61",
     "mapID": "grosbois",
-    "identifier": "Île Grosbois",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -709,7 +671,6 @@
   {
     "_id": "6b07084deff90303047d05bb",
     "mapID": "herons",
-    "identifier": "Héron Island",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -730,7 +691,6 @@
   {
     "_id": "6b172c18232a7134cd675c6e",
     "mapID": "hiam",
-    "identifier": "Île Hiam",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -751,7 +711,6 @@
   {
     "_id": "6b172c185ff3a624ca216540",
     "mapID": "hog",
-    "identifier": "Île Hog",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -772,7 +731,6 @@
   {
     "_id": "6b172c18142b400e5cb2b777",
     "mapID": "jasmin",
-    "identifier": "Île Jasmin",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -793,7 +751,6 @@
   {
     "_id": "6b172c180b92781ce377b8ff",
     "mapID": "jesus",
-    "identifier": "Île Jésus",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -814,20 +771,19 @@
   {
     "_id": "6b0708a4eff90303047d05f8",
     "mapID": "kennedy",
-    "identifier": "Kennedy Island (Milles Iles)",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "eastern-screech-owl.png",
     "EN": {
-      "name": "Kennedy Island (Milles Iles)",
-      "description": "Map location to be confirmed — Kennedy Island is recorded in Laval, in the Rivière des Mille Îles area. Its name became official in 1968. Its local history remains to be documented.",
+      "name": "Kennedy Island",
+      "description": "Kennedy Island is recorded in Laval, in the Rivière des Mille Îles area. Its name became official in 1968. Its local history remains to be documented.",
       "enabled": true,
       "connections": []
     },
     "FR": {
-      "name": "Kennedy Island (Milles Iles)",
-      "description": "Localisation sur la carte à confirmer — L’île Kennedy est répertoriée à Laval, dans le secteur de la rivière des Mille Îles. Son nom a été officialisé en 1968. L’histoire locale de cette île reste à documenter.",
+      "name": "Île Kennedy",
+      "description": "L’île Kennedy est répertoriée à Laval, dans le secteur de la rivière des Mille Îles. Son nom a été officialisé en 1968. L’histoire locale de cette île reste à documenter.",
       "enabled": true,
       "connections": []
     }
@@ -835,7 +791,6 @@
   {
     "_id": "6b172c183ad005ca4eb187a5",
     "mapID": "lafontaine",
-    "identifier": "Île Lafontaine",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -856,7 +811,6 @@
   {
     "_id": "6b172c1881df3db9837b670b",
     "mapID": "lamontagne",
-    "identifier": "Île Lamontagne",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -877,7 +831,6 @@
   {
     "_id": "6b172c188f281154c974016d",
     "mapID": "lapierre",
-    "identifier": "Île Lapierre",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -898,7 +851,6 @@
   {
     "_id": "6b172c183221ca1e4ea9c1f2",
     "mapID": "madore",
-    "identifier": "Île Madore",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -919,7 +871,6 @@
   {
     "_id": "6b172c18ced46e7f23990617",
     "mapID": "menard",
-    "identifier": "Île Ménard",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -940,24 +891,15 @@
   {
     "_id": "6b172c18a47b85ed3d90842a",
     "mapID": "mercier",
-    "identifier": "Île Mercier",
     "enabled": true,
-    "images": [
-      {
-        "driveFileId": "sainte-helene.jpg",
-        "caption": {
-          "FR": "",
-          "EN": ""
-        }
-      }
-    ],
+    "images": [],
     "sounds": [
       {
         "driveFileId": "seagulls.mp3",
         "fileName": "seagulls.mp3",
         "name": {
-          "FR": "",
-          "EN": ""
+          "FR": "Goélands",
+          "EN": "Seagulls"
         },
         "kind": "ambient",
         "volume": 0.8
@@ -966,30 +908,20 @@
     "decorationImageID": "cedar-waxwing.png",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île Mercier is recorded in Montréal, in the Lake of Two Mountains area. Its name has been official since 1968. Other islands in Québec share the same name.",
+      "description": "Île Mercier is recorded in Montréal, in the Lake of Two Mountains area. Its name has been official since 1968. Other islands in Québec share the same name.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île Mercier est répertoriée sur le territoire de Montréal, dans le secteur du lac des Deux Montagnes. Son nom est officiel depuis 1968. D’autres îles portent ce nom au Québec.",
+      "description": "L’île Mercier est répertoriée sur le territoire de Montréal, dans le secteur du lac des Deux Montagnes. Son nom est officiel depuis 1968. D’autres îles portent ce nom au Québec.",
       "enabled": true,
-      "connections": [
-        {
-          "_id": "6b172c18637b1a7dcc167e8f",
-          "category": "Threat",
-          "name": "oil spill",
-          "description": "",
-          "linkedIsland": "6afbc37a6575438c18fdf4fe",
-          "enabled": true
-        }
-      ]
+      "connections": []
     }
   },
   {
     "_id": "6b172c1843d235b9303db91b",
     "mapID": "migneron",
-    "identifier": "Île Migneron",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1010,7 +942,6 @@
   {
     "_id": "6b172c185f55b5343d623117",
     "mapID": "mitan",
-    "identifier": "Île Mitan",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1031,7 +962,6 @@
   {
     "_id": "6b172c183f8bf2978cc8920e",
     "mapID": "montbrun",
-    "identifier": "Île Montbrun",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1052,7 +982,6 @@
   {
     "_id": "6afbc37a6575438c18fdf4fe",
     "mapID": "montreal",
-    "identifier": "Montreal",
     "enabled": true,
     "images": [],
     "sounds": [
@@ -1060,8 +989,8 @@
         "driveFileId": "seagulls.mp3",
         "fileName": "seagulls.mp3",
         "name": {
-          "FR": "",
-          "EN": ""
+          "FR": "Goélands",
+          "EN": "Seagulls"
         },
         "kind": "ambient",
         "volume": 0.8
@@ -1072,19 +1001,10 @@
       "name": "Montreal",
       "description": "The Island of Montréal lies in the Hochelaga Archipelago, between the St. Lawrence River, the Rivière des Prairies and Lake Saint-Louis. Its waterways made it an important meeting place for Indigenous peoples long before European colonization. In 1535, Jacques Cartier visited Hochelaga, a village of the St. Lawrence Iroquoians. The French settlement of Ville-Marie was established in 1642. The Lachine Rapids obstructed navigation upstream until the opening of the Lachine Canal in 1825, which helped Montréal develop into a major commercial and industrial centre. The island’s history illustrates how waterways have shaped settlement, transportation and the transformation of the surrounding archipelago.",
       "enabled": true,
-      "connections": [
-        {
-          "_id": "6b19812ab8610f5d2eff187e",
-          "category": "",
-          "name": "oil",
-          "description": "today",
-          "linkedIsland": "6b172c18a7ffd53abd9f4e77",
-          "enabled": true
-        }
-      ]
+      "connections": []
     },
     "FR": {
-      "name": "Montreal",
+      "name": "Montréal",
       "description": "L’île de Montréal fait partie de l’archipel d’Hochelaga, entre le fleuve Saint-Laurent, la rivière des Prairies et le lac Saint-Louis. Ses voies d’eau en faisaient un lieu de rencontre important pour les peuples autochtones bien avant la colonisation européenne. En 1535, Jacques Cartier visite Hochelaga, un village des Iroquoiens du Saint-Laurent. L’établissement français de Ville-Marie est fondé en 1642. Les rapides de Lachine entravent la navigation vers l’amont jusqu’à l’ouverture du canal de Lachine en 1825, qui contribue à faire de Montréal un important centre commercial et industriel. L’histoire de l’île illustre le rôle des voies d’eau dans le peuplement, les transports et la transformation de l’archipel environnant.",
       "enabled": true,
       "connections": []
@@ -1093,7 +1013,6 @@
   {
     "_id": "6b172c188d3ec25a102cbd02",
     "mapID": "moulin-saint-francois",
-    "identifier": "Île du Moulin de Saint-François",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1114,20 +1033,19 @@
   {
     "_id": "6b172c18efe84cd55e55eb06",
     "mapID": "moutons",
-    "identifier": "Île aux Moutons",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Moutons belongs to the Varennes islands northeast of Montréal. According to the Québec place-names commission, its name recalls the sheep once grazed there, a reminder of the agricultural use of St. Lawrence islands.",
+      "description": "Île aux Moutons belongs to the Varennes islands northeast of Montréal. According to the Québec place-names commission, its name recalls the sheep once grazed there, a reminder of the agricultural use of St. Lawrence islands.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Moutons appartient aux îles de Varennes, au nord-est de Montréal. Selon la Commission de toponymie, son nom rappelle les troupeaux de moutons que l’on y faisait paître autrefois, témoignant d’un usage agricole des îles du Saint-Laurent.",
+      "description": "L’île aux Moutons appartient aux îles de Varennes, au nord-est de Montréal. Selon la Commission de toponymie, son nom rappelle les troupeaux de moutons que l’on y faisait paître autrefois, témoignant d’un usage agricole des îles du Saint-Laurent.",
       "enabled": true,
       "connections": []
     }
@@ -1135,7 +1053,6 @@
   {
     "_id": "6afdce6917a4e05c2bf32047",
     "mapID": "notre-dame",
-    "identifier": "Notre-Dame Island",
     "enabled": true,
     "images": [
       {
@@ -1151,8 +1068,8 @@
         "driveFileId": "seagulls.mp3",
         "fileName": "seagulls.mp3",
         "name": {
-          "FR": "",
-          "EN": ""
+          "FR": "Goélands",
+          "EN": "Seagulls"
         },
         "kind": "ambient",
         "volume": 0.8
@@ -1175,7 +1092,6 @@
   {
     "_id": "6b172c18f01b139f9289bcfc",
     "mapID": "pariseau",
-    "identifier": "Île Pariseau",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1196,7 +1112,6 @@
   {
     "_id": "6b172c18f6598124ae54ffb4",
     "mapID": "paton",
-    "identifier": "Île Paton",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1217,7 +1132,6 @@
   {
     "_id": "6b172c18159ead55e368fa64",
     "mapID": "perrot",
-    "identifier": "Île Perrot",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1238,7 +1152,6 @@
   {
     "_id": "6b172c185dfb7df918b5e5a5",
     "mapID": "perry",
-    "identifier": "Île Perry",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1259,7 +1172,6 @@
   {
     "_id": "6b172c181323f0780ad19e1a",
     "mapID": "pierre",
-    "identifier": "Île de Pierre",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1280,7 +1192,6 @@
   {
     "_id": "6b172c18c4b52854109cab2b",
     "mapID": "pinard",
-    "identifier": "Île à Pinard",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1301,7 +1212,6 @@
   {
     "_id": "6b172c184f7cc1c4caeb8ac4",
     "mapID": "pins",
-    "identifier": "Île aux Pins",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1322,20 +1232,19 @@
   {
     "_id": "6b172c188c3224d07a957981",
     "mapID": "plaines",
-    "identifier": "Île aux Plaines",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Plaines is recorded in the municipality of L’Île-Perrot. Its name became official in 1968. Detailed historical or ecological information has not been confirmed for this entry.",
+      "description": "Île aux Plaines is recorded in the municipality of L’Île-Perrot. Its name became official in 1968. Detailed historical or ecological information has not been confirmed for this entry.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Plaines est répertoriée dans la municipalité de L’Île-Perrot. Son nom a été officialisé en 1968. Aucune description détaillée de son histoire ou de ses habitats n’a été confirmée pour cette notice.",
+      "description": "L’île aux Plaines est répertoriée dans la municipalité de L’Île-Perrot. Son nom a été officialisé en 1968. Aucune description détaillée de son histoire ou de ses habitats n’a été confirmée pour cette notice.",
       "enabled": true,
       "connections": []
     }
@@ -1343,7 +1252,6 @@
   {
     "_id": "6b172c18dec7cda1cd3de570",
     "mapID": "pruches",
-    "identifier": "Île aux Pruches",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1364,20 +1272,19 @@
   {
     "_id": "6b172c18b0700eb986fb7d7b",
     "mapID": "raisins",
-    "identifier": "Île aux Raisins",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — In Parc national des Îles-de-Boucherville, Île aux Raisins lends its name to a walking route starting at the Grosbois service centre. This places it within the park's network for exploring river environments.",
+      "description": "In Parc national des Îles-de-Boucherville, Île aux Raisins lends its name to a walking route starting at the Grosbois service centre. This places it within the park's network for exploring river environments.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — Dans le parc national des Îles-de-Boucherville, le nom de l’île aux Raisins est associé à un parcours pédestre au départ du centre de services Grosbois. Il permet de situer ce secteur dans le réseau de découverte des milieux fluviaux du parc.",
+      "description": "Dans le parc national des Îles-de-Boucherville, le nom de l’île aux Raisins est associé à un parcours pédestre au départ du centre de services Grosbois. Il permet de situer ce secteur dans le réseau de découverte des milieux fluviaux du parc.",
       "enabled": true,
       "connections": []
     }
@@ -1385,20 +1292,19 @@
   {
     "_id": "6b172c18be6968a2142df7fc",
     "mapID": "ronde",
-    "identifier": "Île Ronde",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed — Several islands named Île Ronde are recorded in the region, including in Laval and Vaudreuil-Dorion. A former Île Ronde near Île Sainte-Hélène was also joined to it for Expo 67. The mapID location must be confirmed before associating this entry with any of these histories.",
+      "description": "Several islands named Île Ronde are recorded in the region, including in Laval and Vaudreuil-Dorion. A former Île Ronde near Île Sainte-Hélène was also joined to it for Expo 67.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer — Plusieurs îles Ronde sont répertoriées dans la région, notamment à Laval et à Vaudreuil-Dorion. Une ancienne île Ronde près de l’île Sainte-Hélène a aussi été intégrée à celle-ci pour l’Expo 67. Il faut confirmer la position du mapID avant de relier cette fiche à l’une de ces histoires.",
+      "description": "Plusieurs îles Ronde sont répertoriées dans la région, notamment à Laval et à Vaudreuil-Dorion. Une ancienne île Ronde près de l’île Sainte-Hélène a aussi été intégrée à celle-ci pour l’Expo 67.",
       "enabled": true,
       "connections": []
     }
@@ -1406,7 +1312,6 @@
   {
     "_id": "6b172c187c0757bc207a0709",
     "mapID": "roussin",
-    "identifier": "Île Roussin",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1427,7 +1332,6 @@
   {
     "_id": "6b172c180955981137659abb",
     "mapID": "roxboro",
-    "identifier": "Île de Roxboro",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1448,20 +1352,19 @@
   {
     "_id": "6b172c1861715c5b33d08a04",
     "mapID": "saint-jean",
-    "identifier": "Île Saint-Jean",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed — An Île Saint-Jean is recorded at Terrebonne, while the Québec place-names commission also mentions an Île Saint-Jean near Île à Pinard in the Boucherville islands. Its coordinates should be checked before assigning a history to the island shown on this map.",
+      "description": "An Île Saint-Jean is recorded at Terrebonne, while the Québec place-names commission also mentions an Île Saint-Jean near Île à Pinard in the Boucherville islands.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer — Une île Saint-Jean est répertoriée à Terrebonne, tandis que la Commission de toponymie mentionne aussi une île Saint-Jean près de l’île à Pinard, dans les îles de Boucherville. Il faut vérifier les coordonnées avant d’attribuer une histoire à l’île représentée sur cette carte.",
+      "description": "Une île Saint-Jean est répertoriée à Terrebonne, tandis que la Commission de toponymie mentionne aussi une île Saint-Jean près de l’île à Pinard, dans les îles de Boucherville.",
       "enabled": true,
       "connections": []
     }
@@ -1469,7 +1372,6 @@
   {
     "_id": "6b172c182d13dada6d214daa",
     "mapID": "saint-joseph",
-    "identifier": "Île Saint-Joseph",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1490,7 +1392,6 @@
   {
     "_id": "6b172c1869207c3f61d63eed",
     "mapID": "saint-laurent",
-    "identifier": "Île Saint-Laurent",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1511,20 +1412,19 @@
   {
     "_id": "6b172c18236deb3d69c98522",
     "mapID": "saint-pierre",
-    "identifier": "Île Saint-Pierre",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed because of duplicate place names — Laval's Île Saint-Pierre is part of an island group in the Rivière des Mille Îles important for biodiversity and species dispersal. The mapID must be checked to confirm that it refers to this island.",
+      "description": "Laval's Île Saint-Pierre is part of an island group in the Rivière des Mille Îles important for biodiversity and species dispersal.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer en raison des homonymes — L’île Saint-Pierre de Laval fait partie, avec les îles aux Vaches et voisines, d’un ensemble de la rivière des Mille Îles important pour la biodiversité et la circulation des espèces. Il faut confirmer que le mapID désigne bien cette île.",
+      "description": "L’île Saint-Pierre de Laval fait partie, avec les îles aux Vaches et voisines, d’un ensemble de la rivière des Mille Îles important pour la biodiversité et la circulation des espèces.",
       "enabled": true,
       "connections": []
     }
@@ -1532,7 +1432,6 @@
   {
     "_id": "6b06fd74d246f9a9dafa4d00",
     "mapID": "sainte-helene",
-    "identifier": "St. Helen's Island",
     "enabled": true,
     "images": [
       {
@@ -1548,8 +1447,8 @@
         "driveFileId": "seagulls.mp3",
         "fileName": "seagulls.mp3",
         "name": {
-          "FR": "",
-          "EN": ""
+          "FR": "Goélands",
+          "EN": "Seagulls"
         },
         "kind": "ambient",
         "volume": 0.8
@@ -1572,7 +1471,6 @@
   {
     "_id": "6b172c18429de6a66d5a9335",
     "mapID": "sainte-marguerite",
-    "identifier": "Île Sainte-Marguerite",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1593,7 +1491,6 @@
   {
     "_id": "6b0707b5eff90303047d052c",
     "mapID": "sainte-therese",
-    "identifier": "St. Therese Island",
     "enabled": true,
     "images": [
       {
@@ -1622,7 +1519,6 @@
   {
     "_id": "6b172c18275df6fbd168e08e",
     "mapID": "sept-soeurs",
-    "identifier": "Les Sept-Sœurs",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1643,7 +1539,6 @@
   {
     "_id": "6b172c187096849bda3a4112",
     "mapID": "serre",
-    "identifier": "Île Serre",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1664,7 +1559,6 @@
   {
     "_id": "6b172c18837de8e3a4815a0b",
     "mapID": "soeurs",
-    "identifier": "Île des Sœurs",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1685,7 +1579,6 @@
   {
     "_id": "6b172c18a7ffd53abd9f4e77",
     "mapID": "sunset",
-    "identifier": "Île Sunset",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1706,7 +1599,6 @@
   {
     "_id": "6b172c181c55a9470d790a5f",
     "mapID": "tambault",
-    "identifier": "Île à Tambault",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1727,7 +1619,6 @@
   {
     "_id": "6b172c18e6235711db273a8e",
     "mapID": "todd",
-    "identifier": "Île Todd",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1748,7 +1639,6 @@
   {
     "_id": "6b172c180c125b0e4e47411e",
     "mapID": "tourte-blanche",
-    "identifier": "Île Tourte Blanche",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1769,7 +1659,6 @@
   {
     "_id": "6b172c18be063fe70457a26e",
     "mapID": "tourtes",
-    "identifier": "Île aux Tourtes",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1790,7 +1679,6 @@
   {
     "_id": "6b172c18366b0199c8383f39",
     "mapID": "tremblay",
-    "identifier": "Île du Tremblay",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1811,7 +1699,6 @@
   {
     "_id": "6b172c18dedf7e512cd6ecd2",
     "mapID": "truie",
-    "identifier": "Île à la Truie",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1832,20 +1719,19 @@
   {
     "_id": "6b172c182c100f7ce817f685",
     "mapID": "vaches",
-    "identifier": "Île aux Vaches",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Vaches in Laval forms a group of three islands in the Rivière des Mille Îles with Saint-Pierre and Saint-Joseph. Laval's regional environmental council identifies the group as important for wildlife and plant dispersal and for species at risk.",
+      "description": "Île aux Vaches in Laval forms a group of three islands in the Rivière des Mille Îles with Saint-Pierre and Saint-Joseph. Laval's regional environmental council identifies the group as important for wildlife and plant dispersal and for species at risk.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Vaches, à Laval, fait partie d’un ensemble de trois îles de la rivière des Mille Îles avec les îles Saint-Pierre et Saint-Joseph. Le Conseil régional de l’environnement de Laval souligne l’importance de cet ensemble pour les déplacements de la faune et de la flore et pour les espèces à statut précaire.",
+      "description": "L’île aux Vaches, à Laval, fait partie d’un ensemble de trois îles de la rivière des Mille Îles avec les îles Saint-Pierre et Saint-Joseph. Le Conseil régional de l’environnement de Laval souligne l’importance de cet ensemble pour les déplacements de la faune et de la flore et pour les espèces à statut précaire.",
       "enabled": true,
       "connections": []
     }
@@ -1853,7 +1739,6 @@
   {
     "_id": "6b172c1884db6484969a8132",
     "mapID": "varennes",
-    "identifier": "Îles de Varennes",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1874,20 +1759,19 @@
   {
     "_id": "6b172c18733d534abd8e8544",
     "mapID": "veaux",
-    "identifier": "Île aux Veaux",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Identification to be confirmed (duplicate names in the region) — Île aux Veaux is recorded at Beauharnois in the Lake Saint-Louis area. Its name has been official since 1968. The origin of the name and the island's former uses remain to be documented.",
+      "description": "Île aux Veaux is recorded at Beauharnois in the Lake Saint-Louis area. Its name has been official since 1968. The origin of the name and the island's former uses remain to be documented.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Identification à confirmer (homonymes dans la région) — L’île aux Veaux est répertoriée à Beauharnois, dans le secteur du lac Saint-Louis. Son nom est officiel depuis 1968. L’origine précise du nom et les usages passés de l’île restent à documenter.",
+      "description": "L’île aux Veaux est répertoriée à Beauharnois, dans le secteur du lac Saint-Louis. Son nom est officiel depuis 1968. L’origine précise du nom et les usages passés de l’île restent à documenter.",
       "enabled": true,
       "connections": []
     }
@@ -1895,20 +1779,19 @@
   {
     "_id": "6b172c1834f481578362d75d",
     "mapID": "verte",
-    "identifier": "Île Verte",
     "enabled": true,
     "images": [],
     "sounds": [],
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Map location to be confirmed — Île Verte is recorded in Laval, in the Îles Laval area. Its name became official in 1968, but the Québec place-names commission indicates that its origin is undetermined. It should not be confused with other islands named Île Verte in Québec.",
+      "description": "Île Verte is recorded in Laval, in the Îles Laval area. Its name became official in 1968, but the Québec place-names commission indicates that its origin is undetermined. It should not be confused with other islands named Île Verte in Québec.",
       "enabled": true,
       "connections": []
     },
     "FR": {
       "name": "",
-      "description": "Localisation sur la carte à confirmer — L’île Verte est répertoriée à Laval, dans le secteur des îles Laval. Son nom est officiel depuis 1968, mais la Commission de toponymie indique que son origine n’a pas été déterminée. Elle ne doit pas être confondue avec les autres îles Verte du Québec.",
+      "description": "L’île Verte est répertoriée à Laval, dans le secteur des îles Laval. Son nom est officiel depuis 1968, mais la Commission de toponymie indique que son origine n’a pas été déterminée. Elle ne doit pas être confondue avec les autres îles Verte du Québec.",
       "enabled": true,
       "connections": []
     }
@@ -1916,7 +1799,6 @@
   {
     "_id": "6b172c181185fcb8c24bd1f9",
     "mapID": "visitation",
-    "identifier": "Île de la Visitation",
     "enabled": true,
     "images": [],
     "sounds": [],
@@ -1937,7 +1819,6 @@
   {
     "_id": "6b172c18eb5e24c5955bc8b7",
     "mapID": "wight",
-    "identifier": "Île Wight",
     "enabled": true,
     "images": [],
     "sounds": [],

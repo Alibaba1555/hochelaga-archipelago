@@ -47,11 +47,20 @@ const pagesForGitHub = {
   },
 };
 
+// See the script in index.html: only for when it is opened without Vite.
+const withoutForwarding = {
+  name: "without-forwarding",
+  transformIndexHtml: {
+    order: "pre",
+    handler: (html) => html.replace(/\s*<script id="to-docs">[\s\S]*?<\/script>/, ""),
+  },
+};
+
 export default defineConfig({
   // Relative addresses: the site works in any folder, so the repository can
   // have any name (see also src/siteRoot.js).
   base: "./",
-  plugins: [react(), tailwindcss(), pagesForGitHub],
+  plugins: [react(), tailwindcss(), withoutForwarding, pagesForGitHub],
   build: {
     // GitHub Pages publishes this folder.
     outDir: "docs",

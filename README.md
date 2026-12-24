@@ -20,6 +20,8 @@ The site is in English and French and has three parts:
 
 This copy runs on its own, without a server. The full project reads the islands' texts, photographs and sounds and the credits from a server (Express, MongoDB and Google Drive), and has an admin page to edit them. Here they are files in `public/data/`, saved on December 23, 2026, and the admin page is left out.
 
+Entries that were only typed to try the admin page are left out too, and so are the team's working notes in the texts (`tools/tidy.mjs`). For 14 islands with common names, such as Île Ronde or Île Saint-Pierre, it is still to be confirmed which one the map shows.
+
 The full project is at [Jimmy-Le/CART470Project](https://github.com/Jimmy-Le/CART470Project). The scripts that generated the textures, the waterlines, the woods and the intro's town are there too.
 
 ## Running it
@@ -31,8 +33,9 @@ npm install
 npm run dev
 ```
 
+- Without installing anything, the built site also opens with any static server, such as VS Code's Live Server.
 - `npm run build` writes the site to `docs/`, the folder GitHub Pages publishes.
-- `npm run update` copies the code, texts, pictures and sounds again from the full project, then builds. It only works while this folder sits inside that project (see `tools/update.mjs`).
+- `npm run update` copies the code, texts, pictures and sounds again from the full project, then builds. The full project has to be the folder around this one, or `CART470Project` next to it (see `tools/update.mjs`).
 
 ## Where things are
 

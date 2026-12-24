@@ -1,7 +1,8 @@
 /* What every page starts from. In the full project these rules are in
    index.css, App.css and presentation-theme.css, next to those of the pages
    that are not part of this version. */
-@import "tailwindcss";
+/* Only Tailwind's reset is used, none of its classes. */
+@import "tailwindcss" source(none);
 
 :root {
   font: 18px/145% system-ui, 'Segoe UI', Roboto, sans-serif;

@@ -52,7 +52,7 @@ const Credits = page(() => import("./pages/Credits.jsx"), () => [StylizedMapPage
 
 const render = () => createRoot(document.getElementById("root")).render(
   <StrictMode>
-    <BrowserRouter basename={SITE_ROOT.replace(/(?<=.)\/$/, "")}>
+    <BrowserRouter basename={SITE_ROOT}>
       <MapTransition>
         <Suspense fallback={null}>
           <Routes>

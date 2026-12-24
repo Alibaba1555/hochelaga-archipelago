@@ -1,21 +1,26 @@
-// Brings this version up to date with the full project. It only works while
-// this folder sits inside that project.
+// Brings this version up to date with the full project, which has to be the
+// folder around this one or the one next to it (../CART470Project).
 //
 //   npm run update                     the code, then the texts, pictures and sounds, then docs/
 //   npm run update -- --code           only the code, then docs/
 //   npm run update -- --data           only the texts, pictures and sounds, then docs/
 //   npm run update -- --from http://localhost:3001
 //                                      read the texts from the server on this computer, not the live site
+//   npm run update -- --project D:\maps\CART470Project
+//                                      the full project is somewhere else
 import { createHash } from "node:crypto";
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";
 import { build } from "vite";
+import { soundName, tidy } from "./tidy.mjs";
 
 const args = process.argv.slice(2);
 const option = (name, fallback) => (args.includes(name) ? args[args.indexOf(name) + 1] : fallback);
 const HERE = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
-const PROJECT = path.resolve(HERE, option("--project", ".."), "interactive-map-app");
+const places = [option("--project"), "..", "../CART470Project"].filter(Boolean)
+  .map((place) => path.resolve(HERE, place, "interactive-map-app"));
+const PROJECT = places.find((place) => fs.existsSync(path.join(place, "src/main.jsx")));
 const SERVER = option("--from", "https://archipel-hochelaga.onrender.com").replace(/\/+$/, "");
 const only = args.includes("--code") || args.includes("--data");
 
@@ -62,6 +67,8 @@ const CHANGES = {
   ],
   "src/components/stylizedMapPreview/folioContent.js": [
     ["`/api/images/${record.decorationImageID}`", "photoSrc(record.decorationImageID)"],
+    // "St. Lawrence" is not the end of a sentence.
+    ["first.match(/^(.{40,}?[.!?…])\\s+(.+)$/s)", "first.match(/^(.{39,}?(?:[^t]|[^S]t)[.!?…])\\s+(.+)$/s)"],
   ],
   "src/components/credits/creditsData.js": [
     ["// The credits come only from the server (GET /api/credits, edited on the\n// admin page, Credits tab). No file to fall back on: if the server cannot\n// answer, the page says so, so an old list is never shown as current.\n",
@@ -114,7 +121,7 @@ function importsOf(file, text) {
 }
 
 function updateCode() {
-  if (!fs.existsSync(path.join(PROJECT, "src/main.jsx"))) stop(`The full project is not in ${PROJECT}.`);
+  if (!PROJECT) stop(`The full project was not found. Looked for:\n${places.join("\n")}\nSay where it is with --project.`);
   const kept = new Set();
   let changed = 0;
   // From src/main.jsx, follow every import: only what the pages use is copied.
@@ -197,22 +204,20 @@ async function updateData() {
   }
   const drawings = new Map((await askJson("/api/images")).map((image) => [image.driveFileId, image.name]));
 
-  // One language of an island, with only the links that are shown and say
-  // something ("aaa" and the like were typed to try the admin page).
+  // One language of an island, with only the links that are shown.
   const language = (entry) => entry?.enabled === false ? { enabled: false } : {
     name: entry?.name ?? "",
     description: entry?.description ?? "",
     enabled: true,
     connections: (entry?.connections ?? [])
-      .filter((link) => link.enabled && (link.name || link.description || link.linkedIsland) && !/^(.)\1{2,}$/.test(link.name))
+      .filter((link) => link.enabled)
       .map(({ _id, category, name, description, linkedIsland }) => ({ _id, category, name, description, linkedIsland, enabled: true })),
   };
 
   const records = [];
-  for (const island of islands) {
-    // Without a mapID, an island is not on the map.
-    if (!island.mapID) continue;
-    const record = { _id: island._id, mapID: island.mapID, identifier: island.identifier.trim(), enabled: island.enabled };
+  // Without a mapID, an island is not on the map.
+  for (const island of islands.filter((record) => record.mapID).map(tidy)) {
+    const record = { _id: island._id, mapID: island.mapID, enabled: island.enabled };
     if (island.enabled) {
       const photos = island.images?.length ? island.images : island.imageID ? [{ driveFileId: island.imageID }] : [];
       const sounds = island.sounds?.length ? island.sounds : island.audio?.driveFileId
@@ -223,7 +228,7 @@ async function updateData() {
       }
       record.sounds = [];
       for (const { driveFileId, fileName, name, kind, volume } of sounds) {
-        record.sounds.push({ driveFileId: await saved("audio", driveFileId, fileName || island.mapID), fileName, name: { FR: name?.FR ?? "", EN: name?.EN ?? "" }, kind, volume });
+        record.sounds.push({ driveFileId: await saved("audio", driveFileId, fileName || island.mapID), fileName, name: soundName(fileName, name), kind, volume });
       }
       record.decorationImageID = island.decorationImageID
         ? await saved("images", island.decorationImageID, drawings.get(island.decorationImageID) ?? `${island.mapID}-drawing`) : "";
