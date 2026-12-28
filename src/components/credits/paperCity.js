@@ -822,7 +822,9 @@ export default class PaperCity {
         // Upper rows (Dec 18): strung over the shop fronts, below the roofs
         // (on a tall screen a third one, over the roofs, like bunting).
         const height = row ? (inRow % 2 ? 0.4 : 0) + (row === 1 ? 7.4 : 10.3) + QUAY_TOP
-          : (li % 2 ? 4.9 : 4.4) + QUAY_TOP + (this.phone && !rowOf.includes(1) ? (li % 2) * 1.6 : 0);
+          : (li % 2 ? 4.9 : 4.4) + QUAY_TOP + (this.phone && !rowOf.includes(1) ? (li % 2) * 1.6 : 0)
+            // Tall cards (a sentence, Dec 27) hang higher, clear of the gull on the boat.
+            + Math.max(0, Math.max(0, ...arts.map((a) => a.h)) - 1.75) * 1.1;
         const sag = 0.35 + width * 0.03;
         const at = (t) => [lx + width * t, height - sag * 4 * t * (1 - t)];
         // The line itself, a thin cord, with a post at each end.

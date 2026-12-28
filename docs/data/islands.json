@@ -236,7 +236,7 @@
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Île Bourdon at the mouth of the L’Assomption River is a low-lying island at Repentigny. It was granted to Jean-Baptiste Legardeur de Repentigny in 1672. Its name commemorates Jean Bourdon, an engineer and surveyor of New France.",
+      "description": "Île Bourdon is a low-lying island at Repentigny, at the mouth of the L’Assomption River. It was granted to Jean-Baptiste Legardeur de Repentigny in 1672. Its name commemorates Jean Bourdon, an engineer and surveyor of New France.",
       "enabled": true,
       "connections": []
     },
@@ -463,7 +463,7 @@
     "decorationImageID": "ring-billed-gull.png",
     "EN": {
       "name": "Île Deslauriers",
-      "description": "Most of the Ring-billed Gulls seen in Montréal were born on Île Deslauriers, a nesting site for approximately 50,000 gulls. During the breeding season, this protected bird sanctuary functions as a living laboratory for toxicologists including Jonathan Verreault (Université du Québec à Montréal) and Anna Lippold (McGill University), who study the toxins gulls encounter while feeding at the nearby Lachenaie landfill. As Verreault explains, landfills provide birds with a predictable source of food, but also expose them to a mixture of harmful chemicals. For Lippold, research on the island may help inform future environmental regulation. Commercial shipping traffic poses additional threats polluting the water, accelerating erosion, and raising concerns that Île Deslauriers may gradually shrink or disappear.",
+      "description": "Most of the Ring-billed Gulls seen in Montréal were born on Île Deslauriers, a nesting site for approximately 50,000 gulls. During the breeding season, this protected bird sanctuary functions as a living laboratory for toxicologists including Jonathan Verreault (Université du Québec à Montréal) and Anna Lippold (McGill University), who study the toxins that gulls encounter while feeding at the nearby Lachenaie landfill. As Verreault explains, landfills provide birds with a predictable source of food, but also expose them to a mixture of harmful chemicals. For Lippold, research on the island may help inform future environmental regulation. Commercial shipping traffic poses additional threats polluting the water, accelerating erosion, and raising concerns that Île Deslauriers may gradually shrink or disappear.",
       "enabled": true,
       "connections": [
         {
@@ -1605,7 +1605,7 @@
     "decorationImageID": "",
     "EN": {
       "name": "",
-      "description": "Île à Tambault is recorded at Beauharnois, in the Lake Saint-Louis area. Its name has been official since 1968. Its particular history and habitats remain to be documented.",
+      "description": "Île à Tambault is located near Beauharnois, in the Lake Saint-Louis area. Its name was registered in 1968. Its particular history and habitats remain to be documented.",
       "enabled": true,
       "connections": []
     },

@@ -94,6 +94,45 @@ function Framed({ className, children }) {
   );
 }
 
+// The little boat on the progress bar (Dec 27, Tianshun): the paper boat of
+// the river, drawn by hand in ink, with the map still printed on its hull. It
+// sails along the bar as the real one sails down the street; its bow lifts and
+// two strokes of wake show behind it while it moves (the loop below).
+// It follows the story too: a small gull lands on it once Steven Gull has
+// landed on the real boat, and at night it carries its own lantern.
+function LittleBoat() {
+  return (
+    <svg className="cr-mini-boat" viewBox="0 0 52 38">
+      <radialGradient id="cr-mini-glow"><stop offset="0" stopColor="#ffd98a" stopOpacity=".75" /><stop offset="1" stopColor="#ffb95a" stopOpacity="0" /></radialGradient>
+      <g className="cr-mini-wake">
+        <path d="M-3 29.5q3 -2.4 6.2 -.4M-7 34q4 -2.6 8.6 -.3" />
+      </g>
+      <path className="cr-mini-paper" d="M4.6 18.4Q14 21.8 26.2 22.2Q38.4 21.6 48 17.4Q44.6 26.2 38.8 33.2Q26 35.2 14.2 33.6Q8.4 26.8 4.6 18.4Z" />
+      <path className="cr-mini-print" d="M9.6 23.4q4.4 -.6 6.2 2.2t6.8 2.4M33.6 27.8q3.4 .4 5.2 -2.2" />
+      <path className="cr-mini-paper" d="M15.6 21.5Q20.4 12.2 26.6 3.4Q32.2 12.4 37 21Q26.4 23.4 15.6 21.5Z" />
+      <path className="cr-mini-shade" d="M26.6 3.4Q32.2 12.4 37 21Q31.6 22.2 26.3 22.2Q26 12.6 26.6 3.4Z" />
+      <path className="cr-mini-ink" d="M4.6 18.4Q14 21.8 26.2 22.2Q38.4 21.6 48 17.4Q44.6 26.2 38.8 33.2Q26 35.2 14.2 33.6Q8.4 26.8 4.6 18.4ZM15.6 21.5Q20.4 12.2 26.6 3.4Q32.2 12.4 37 21" />
+      <path className="cr-mini-crease" d="M26.5 4.8Q25.9 13 26.3 22M14.6 33.2Q19.8 27.4 26.2 22.6Q32.6 27.2 38.4 32.8" />
+      <g className="cr-mini-lantern">
+        <circle className="cr-mini-glow" cx="53.4" cy="12.6" r="15" />
+        <path className="cr-mini-ink" d="M45.6 19.2Q46 6.6 53.2 6.4V8.6" />
+        <path className="cr-mini-light" d="M51.2 8.8H55.6L57.6 12.7L55.4 16.8H51.4L49.4 12.8Z" />
+        <path className="cr-mini-caps" d="M50.8 8.7H56M51 16.9H55.8M53.4 17V19.4" />
+      </g>
+      <g className="cr-mini-gull">
+        <path className="cr-mini-legs" d="M25.2 3.6L25.5 -.6M28 3.9L28.2 -.6" />
+        <path className="cr-mini-feathers" d="M16.6 -4Q20.4 -8 25.2 -8.6Q28.6 -9.2 28.9 -12.6Q29.8 -16 33 -15.6Q36 -15 35.4 -11.8Q35 -8.8 33.8 -6Q31.8 -.6 26.6 -.2Q21 0 16.6 -4Z" />
+        <path className="cr-mini-wing" d="M15.4 -3.2Q20.6 -8 26 -7Q29.2 -6 28.8 -3.8Q25 -1.2 21.2 -1.9Q18.2 -2.4 15.4 -3.2Z" />
+        <path className="cr-mini-tip" d="M12.6 -2.9L18.8 -5.2L18.6 -2.5Z" />
+        <path className="cr-mini-beak" d="M35.3 -13.7L39.6 -12.3L35.2 -11.2Z" />
+        <circle className="cr-mini-eye" cx="33" cy="-13" r=".85" />
+      </g>
+      {/* The pen went over it once more, not quite in the same place. */}
+      <path className="cr-mini-again" d="M5.6 19.4Q8.8 27.4 14.8 33.9M26.9 2.7Q21.2 11.4 16.4 20.4M47 18.6Q43.8 26.6 39.4 32.3" />
+    </svg>
+  );
+}
+
 function Kicker({ children }) {
   return <p className="cr-kicker"><span className="cr-kicker-rule" />{children}<span className="cr-kicker-rule" /></p>;
 }
@@ -146,6 +185,7 @@ export default function Credits() {
   };
   const stopVoyage = () => { autoplay.current.on = false; setVoyaging(false); };
   const progressRef = useRef(null);
+  const miniRef = useRef(null); // the little boat on the progress bar
   const motion = useRef({ target: 0, shown: 0, max: 1, velocity: 0 });
   // The water and the boat always move, unless the system asks for reduced motion.
   const live = useRef({ reduce });
@@ -311,6 +351,16 @@ export default function Credits() {
       if (coverRef.current) coverRef.current.hidden = true; // the sheet in the scene takes over
       const done = Math.max(0, Math.min(1, m.shown / m.max));
       if (progressRef.current) progressRef.current.style.transform = `scaleX(${done})`;
+      if (miniRef.current) {
+        // How far the picture is behind the hand: the boat's speed.
+        const speed = calm ? 0 : Math.max(-1, Math.min(1, (m.target - m.shown) * 2.5));
+        miniRef.current.style.transform = `translateX(${(done * 100).toFixed(2)}%)`;
+        miniRef.current.style.setProperty('--tilt', `${(-9 * speed).toFixed(1)}deg`);
+        miniRef.current.style.setProperty('--wake', Math.max(0, speed).toFixed(2));
+        // The gull and the lantern, with those of the real boat (paperCity.js).
+        miniRef.current.classList.toggle('has-gull', city.gullSettled());
+        miniRef.current.style.setProperty('--lamp', Math.max(0, Math.min(1, (city.nightAmount() - 0.12) / 0.3)).toFixed(2));
+      }
       const nearest = Math.round(m.shown);
       if (nearest !== shownStop) { shownStop = nearest; setStop(nearest); }
       const shell = city.turtleScreen();
@@ -485,7 +535,7 @@ export default function Credits() {
   } else if (credits && stop <= 0) {
     cartouche = (
       <Framed className="cr-cartouche cr-cartouche--opening" key={`open-${lang}`}>
-        <Kicker>{credits.page.eyebrow}</Kicker>
+        {credits.page.eyebrow && <Kicker>{credits.page.eyebrow}</Kicker>}
         <h1 className="cr-title">{credits.page.title}</h1>
         <span className="cr-rule" />
         <p className="cr-intro">{credits.page.intro}</p>
@@ -500,7 +550,8 @@ export default function Credits() {
     cartouche = (
       <Framed className="cr-cartouche cr-cartouche--ending" key={`end-${lang}`}>
         <Kicker>{credits.page.endingLabel}</Kicker>
-        <h2 className="cr-heading">{credits.page.endingTitle}<br /><em>{credits.page.endingEm}</em></h2>
+        {/* On one line, in one colour (Dec 27, Liz). Before: the second part under it, in brown italics. */}
+        <h2 className="cr-heading">{[credits.page.endingTitle, credits.page.endingEm].filter(Boolean).join(' ')}</h2>
         <span className="cr-rule" />
         <p className="cr-intro">{credits.page.thanks}</p>
         <button type="button" className="cr-return" onClick={() => { motion.current.velocity = 0; motion.current.target = 0; }}>
@@ -572,7 +623,7 @@ export default function Credits() {
       )}
 
       <div className="cr-scale" aria-hidden="true">
-        <div className="cr-scale-bar"><span ref={progressRef} className="cr-scale-fill" /></div>
+        <div className="cr-scale-bar"><span ref={progressRef} className="cr-scale-fill" /><span ref={miniRef} className="cr-mini"><LittleBoat /></span></div>
       </div>
 
       {/* The whole list for screen readers and search, in reading order. */}
@@ -581,7 +632,7 @@ export default function Credits() {
           {credits.sections.map((section, k) => (
             <div key={k}>
               <h2>{section.number}. {section.label}: {section.title}</h2>
-              <ul>{section.people.map((p, j) => <li key={j}>{p.role ? `${p.role}: ` : ''}{p.name}</li>)}</ul>
+              <ul>{section.people.map((p, j) => <li key={j}>{[p.role, p.name].filter(Boolean).join(': ')}</li>)}</ul>
               {section.note && <p>{section.note}</p>}
             </div>
           ))}

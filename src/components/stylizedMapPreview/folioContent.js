@@ -20,6 +20,7 @@ export function splitDescription(text) {
   const paragraphs = paragraphsOf(text);
   if (!paragraphs.length) return { lead: "", body: [] };
   const [first, ...rest] = paragraphs;
+  // The full stop of "St." (St. Lawrence) does not end the sentence (Dec 27).
   const sentence = first.match(/^(.{39,}?(?:[^t]|[^S]t)[.!?…])\s+(.+)$/s);
   if (!sentence) return { lead: first, body: rest };
   return { lead: sentence[1], body: [sentence[2], ...rest] };

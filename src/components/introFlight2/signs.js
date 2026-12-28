@@ -33,7 +33,9 @@ export const NAMES=[
   {at:4.6,spot:[-6.6,12.7],text:['Fleuve Saint-Laurent','St. Lawrence River'],colour:0x2d5257,size:.19,leave:7.2},
   {at:6.1,meeting:true,spot:[-2.6,10.9],text:['Tiohtià:ke','Tiohtià:ke'],size:.26,track:.45,leave:8.4},
   {kind:'champlain',still:true,at:9.0,spot:[11.36,4.29],size:.13,leave:10.6,text:['Pont Samuel-De Champlain','Samuel De Champlain Bridge']},
-  {kind:'lock',at:10.9,spot:[9.46,2.04],size:CRAFT_LOOK ? .094:.12,text:['Écluse de Saint-Lambert','Saint-Lambert Lock']},
+  // lens: where the finished look puts this name, and how much longer the lens
+  // holds it (s), so its foot is not blurred (lighting.js, Dec 27).
+  {kind:'lock',at:10.9,lens:{spot:[9.5,2.82],hold:.75},spot:[9.46,2.04],size:CRAFT_LOOK ? .094:.12,text:['Écluse de Saint-Lambert,|Voie maritime du Saint-Laurent','St. Lambert Lock,|St. Lawrence Seaway']},
   {kind:'biosphere',at:13.2,spot:[8.59,.6],size:.1,text:['La Biosphère','The Biosphere']},
   {kind:'cartier',at:15.4,spot:[8.66,.24],size:.085,text:['Pont|Jacques-Cartier','Jacques Cartier|Bridge']},
   {kind:'port',at:18.35,spot:[9.82,-6.56],size:.13,text:['Port de Montréal','Port of Montréal']},
@@ -47,14 +49,14 @@ const advanceOf=(ch,size)=>((letters.glyphs[ch]?.ha??letters.resolution*.3)/lett
 export function nameFootprints(lean=false){
   const cam=planCamera(lean)
   return NAMES.map(entry=>{
-    // Stack the bilingual lock label beside the channel on compact screens.
+    // The lock's name stands in front of the channel on compact screens.
     let n=entry
     if(CRAFT_LOOK&&lean&&entry.kind==='champlain')
       n={...entry,size:.099,spot:[12.37,4.47],text:['Pont Samuel-|De Champlain','Samuel De|Champlain Bridge']}
     else if(CRAFT_LOOK&&lean&&entry.kind==='marcotte')
       n={...entry,size:.087,spot:[10.15,-17.95]}
     else if(lean&&entry.kind==='lock')
-      n={...entry,size:.066,spot:CRAFT_LOOK?[10.79,2.21]:[9.76,1.77],text:entry.text.map(t=>t.replace(/ (?!.* )/,'|'))}
+      n={...entry,size:.058,...(CRAFT_LOOK?{at:11.5,spot:[10.2,2.94]}:{spot:[9.76,1.77]})}
     else if(CRAFT_LOOK&&lean&&entry.kind==='biosphere')
       n={...entry,size:.074,spot:[9.6,.16]}
     else if(CRAFT_LOOK&&lean&&entry.kind==='port')
@@ -63,7 +65,9 @@ export function nameFootprints(lean=false){
       if(entry.kind==='cartier')n={...entry,size:lean?.066:.074,spot:[8.695,.242]}
       if(entry.kind==='port')n={...entry,size:.115,spot:[9.77,-6.22]}
       if(entry.kind==='marcotte')n={...entry,size:.066,spot:[11.34,-16.44]}
-      if(entry.kind==='lock')n={...entry,size:.084,spot:[9.44,2.08],text:['Écluse de|Saint-Lambert','Saint-Lambert|Lock']}
+      // On the water in front of the lock: the longer name (Dec 27, Liz: say
+      // Seaway too) would stand across the gates beside it. `lens` in NAMES keeps it sharp.
+      if(entry.kind==='lock')n={...entry,at:11.4,size:.076,spot:[9.5,2.82]}
       if(entry.kind==='centrale')n={...entry,size:.134,spot:[-.79,-6.96]}
     }
     const size=n.size??(lean?.13:.12),[sx,sz]=n.spot,eye=cam(n.at,16/9).eye

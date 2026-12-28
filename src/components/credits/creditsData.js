@@ -16,12 +16,12 @@ export const UI = {
     // The turtles at the land acknowledgement (Dec 14), one line per tap.
     turtles: 'Les tortues, sur leur bûche',
     turtleLines: [
-      'Bien des peuples autochtones appellent cette terre l’île de la Tortue.',
+      'L’île de la Tortue est un nom autochtone de l’Amérique du Nord.',
       'Nous, les tortues géographiques, vivons dans ces rivières depuis très longtemps.',
       'Doucement, s’il vous plaît. On prend le soleil.',
     ],
     sound: 'Son', soundOn: 'Activer le son', soundOff: 'Couper le son',
-    play: 'Lancer le voyage', pause: 'Arrêter le bateau', orScroll: 'ou faire défiler à votre rythme', orSwipe: 'ou glisser à votre rythme',
+    play: 'Commencer ici', pause: 'Arrêter le bateau', orScroll: 'ou faire défiler à votre rythme', orSwipe: 'ou glisser à votre rythme',
     failTitle: 'Le générique ne peut pas être chargé pour le moment.',
     failBody: 'Le serveur ne répond pas. Réessayez dans quelques minutes.',
     retry: 'Réessayer',
@@ -39,12 +39,12 @@ export const UI = {
     gull: 'Steven Gull, aboard',
     turtles: 'The turtles, on their log',
     turtleLines: [
-      'Many Indigenous peoples call this land Turtle Island.',
+      'Turtle Island is an Indigenous name for North America.',
       'We map turtles have lived in these rivers for a very long time.',
       'Slowly, please. We’re sunning.',
     ],
     sound: 'Sound', soundOn: 'Turn sound on', soundOff: 'Turn sound off',
-    play: 'Start the voyage', pause: 'Stop the boat', orScroll: 'or scroll at your own pace', orSwipe: 'or swipe at your own pace',
+    play: 'Start here', pause: 'Stop the boat', orScroll: 'or scroll at your own pace', orSwipe: 'or swipe at your own pace',
     failTitle: 'The credits cannot be loaded right now.',
     failBody: 'The server is not answering. Please try again in a few minutes.',
     retry: 'Try again',
@@ -77,7 +77,8 @@ export function toRoman(n) {
 }
 
 // One language of the credits: plain strings, sections numbered in Roman
-// numerals (as on the map's compass), people without a name left out.
+// numerals (as on the map's compass), empty cards left out. A card with a
+// role but no name is a sentence on its own (Dec 27, the land acknowledgement).
 export function creditsIn(data, lang) {
   const key = lang === 'EN' ? 'en' : 'fr';
   const other = key === 'fr' ? 'en' : 'fr';
@@ -92,7 +93,7 @@ export function creditsIn(data, lang) {
       label: pick(section.label),
       title: pick(section.title),
       note: pick(section.note),
-      people: (section.people || []).filter((p) => p.name).map((p) => ({ role: pick(p.role), name: p.name })),
+      people: (section.people || []).map((p) => ({ role: pick(p.role), name: p.name || '' })).filter((p) => p.name || p.role),
     })),
   };
 }

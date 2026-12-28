@@ -125,6 +125,32 @@ button.cr-label:disabled { opacity: .65; cursor: default; }
 .cr-scale { position: fixed; z-index: 5; left: 24px; bottom: 18px; display: flex; align-items: center; gap: 10px; pointer-events: none; color: var(--cr-ink-strong); }
 .cr-scale-bar { position: relative; width: 170px; height: 6px; border: 1px solid var(--cr-ink); background: repeating-linear-gradient(90deg, #f1ead8 0 20%, var(--cr-ink) 20% 40%); box-shadow: 0 0 0 2px rgba(203, 197, 180, .8); }
 .cr-scale-fill { position: absolute; inset: 0 auto 0 0; width: 100%; background: var(--cr-accent); transform: scaleX(0); transform-origin: left; opacity: .85; }
+/* The little boat (Credits.jsx, LittleBoat). .cr-mini is as wide as the bar,
+   so moving it by a share of its own width moves the boat along the bar. */
+.cr-mini { position: absolute; left: 0; bottom: 1px; width: 100%; height: 0; }
+.cr-mini-boat { position: absolute; left: -19px; bottom: 0; width: 38px; overflow: visible; rotate: var(--tilt, 0deg); transform-origin: 30% 90%; animation: cr-mini-bob 3.6s ease-in-out infinite; }
+@keyframes cr-mini-bob { 0%, 100% { transform: translateY(.6px) rotate(-1.6deg); } 50% { transform: translateY(-.8px) rotate(1.8deg); } }
+.cr-mini-boat path { stroke-linecap: round; stroke-linejoin: round; }
+.cr-mini-paper { fill: #f3ead3; }
+.cr-mini-shade { fill: #dfd1b1; }
+.cr-mini-print { fill: none; stroke: #86abb4; stroke-width: 3.2; }
+.cr-mini-ink { fill: none; stroke: #4a3829; stroke-width: 1.7; }
+.cr-mini-crease { fill: none; stroke: #4a3829; stroke-width: .9; opacity: .7; }
+.cr-mini-again { fill: none; stroke: #4a3829; stroke-width: .7; opacity: .55; }
+.cr-mini-gull { opacity: 0; transform: translate(-22px, -20px) rotate(-24deg); transform-box: fill-box; transform-origin: 50% 100%; transition: transform .7s cubic-bezier(.3, .9, .4, 1.25), opacity .25s ease; }
+.cr-mini.has-gull .cr-mini-gull { opacity: 1; transform: none; }
+.cr-mini-feathers { fill: #fbf8ef; stroke: #4a3829; stroke-width: 1.3; }
+.cr-mini-wing { fill: #a9b2b4; stroke: #4a3829; stroke-width: 1; }
+.cr-mini-tip { fill: #4a3829; stroke: #4a3829; stroke-width: .6; }
+.cr-mini-beak { fill: #e3a23b; stroke: #4a3829; stroke-width: .7; }
+.cr-mini-legs { fill: none; stroke: #c98236; stroke-width: 1.3; }
+.cr-mini-eye { fill: #33261b; }
+.cr-mini-lantern { opacity: var(--lamp, 0); }
+.cr-mini-glow { fill: url(#cr-mini-glow); }
+.cr-mini-light { fill: #ffdf9f; stroke: #8e3b2f; stroke-width: .8; }
+.cr-mini-caps { fill: none; stroke: #8e3b2f; stroke-width: 1.5; }
+.cr-mini-wake { opacity: var(--wake, 0); }
+.cr-mini-wake path { fill: none; stroke: #f6f1e2; stroke-width: 1.8; }
 .cr-scale-text { padding: 1px 8px; font: italic 500 15px/1.2 'Atlas Water Italic', Georgia, serif; background: rgba(203, 197, 180, .85); }
 
 .cr-sr-only { position: absolute !important; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0; }
@@ -143,10 +169,12 @@ button.cr-label:disabled { opacity: .65; cursor: default; }
   .cr-intro, .cr-note { font-size: 17px; }
   .cr-scale { left: 12px; bottom: 10px; }
   .cr-scale-bar { width: 100px; }
+  .cr-mini-boat { left: -15px; width: 30px; }
 }
 
 @media (prefers-reduced-motion: reduce) {
-  .cr-cartouche, .cr-say, .cr-hint-arrow, .cr-play-icon { animation: none; }
+  .cr-cartouche, .cr-say, .cr-hint-arrow, .cr-play-icon, .cr-mini-boat { animation: none; }
+  .cr-mini-gull { transition: none; }
 }
 
 /* ---------- The way in from the map: the chart folds into the boat ---------- */

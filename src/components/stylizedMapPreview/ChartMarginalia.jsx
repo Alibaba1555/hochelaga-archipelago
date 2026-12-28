@@ -539,13 +539,22 @@ function IslandSearch({ islands, onChoose, lang = 'FR', open, onOpen, onClose })
             const label = key === 'back' ? '⌫' : key === 'close' ? '×' : key;
             const name = key === 'back' ? words.back : key === 'close' ? words.close : key;
             const act = () => (key === 'back' ? back() : key === 'close' ? (flash('close'), close()) : type(key));
-            return <g key={key} className={'smp-key' + (pressed === key ? ' is-pressed' : '') + (key.length > 1 ? ' smp-key--' + key : '')}
+            const actionKey = key === 'back' || key === 'close';
+            const raised = key === 'close' || (key === 'back' && query.length > 0);
+            const [radialX, radialY] = keyPoint(1, angle);
+            const face = sector(track.inner + 2, track.outer - 2.6, angle - pitch / 2 + .9, angle + pitch / 2 - .9);
+            return <g key={key} className={'smp-key' + (pressed === key ? ' is-pressed' : '') + (key.length > 1 ? ' smp-key--' + key : '') + (raised ? ' is-raised' : '')}
+              style={actionKey ? { '--key-radial-x': radialX, '--key-radial-y': radialY } : undefined}
               role="button" tabIndex={open ? 0 : -1} aria-label={name}
               onPointerDown={(event) => { event.stopPropagation(); event.preventDefault(); if (open && event.button === 0) act(); }}
               onKeyDown={(event) => { if (event.key === ' ') { event.preventDefault(); event.stopPropagation(); act(); } }}>
-              <path className="smp-key-face" d={sector(track.inner + 2, track.outer - 2.6, angle - pitch / 2 + .9, angle + pitch / 2 - .9)} />
+              {/* The stationary base reveals a shallow edge when an action key rises. */}
+              {actionKey && <path className="smp-key-base" d={face} />}
+              <g className="smp-key-cap">
+                <path className="smp-key-face" d={face} />
+                <text className="smp-key-label" transform={'rotate(' + angle + ') translate(' + (middle - .4) + ' 0) rotate(90)'}>{label}</text>
+              </g>
               <path className="smp-dial-divider" transform={'rotate(' + (angle - pitch / 2) + ')'} d={'M' + (track.inner + .3) + ' 0H' + (track.outer - 1.6)} />
-              <text className="smp-key-label" transform={'rotate(' + angle + ') translate(' + (middle - .4) + ' 0) rotate(90)'}>{label}</text>
             </g>;
           })}
           <path className="smp-dial-divider" transform={'rotate(' + KEY_SPAN.to + ')'} d={'M' + (track.inner + .3) + ' 0H' + (track.outer - 1.6)} />

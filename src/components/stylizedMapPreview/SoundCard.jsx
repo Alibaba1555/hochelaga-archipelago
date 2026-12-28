@@ -5,7 +5,7 @@ import { hush } from "../siteSound.js";
 // "Sounds of the island" (Dec 18): the island's recordings, as specimen tags
 // hanging on strings from a rod, to be heard together like a small symphony
 // of the island (soundscape.js).
-// - "Écouter l'île", the large plaque, brings the voices in one after the
+// - "Écouter" / "Listen", the large plaque, brings the voices in one after the
 //   other (each tag swings as its voice joins); pressed again, they fade out.
 // - Before that, a tap on a tag lets that voice be heard alone.
 // - While listening, a tap silences a voice (its tag goes pale, its string
@@ -217,8 +217,9 @@ export default function SoundCard({ sounds, labels, closing }) {
   }
 
   const voices = sounds.filter((sound) => state[sound.key].on).length;
-  const hint =
-    mode === "playing" ? labels.soundsHintPlaying : mode === "audition" ? labels.soundsHintSolo : labels.soundsHint;
+  // Simpler words (Dec 27, Liz): the plaque says only Listen or Pause, and an
+  // island with one recording needs no explanation at all.
+  const hint = sounds.length > 1 ? (mode === "playing" ? labels.soundsHintPlaying : labels.soundsHint) : "";
 
   return (
     <section className="smp-sounds" aria-labelledby="smp-sounds-title" data-mode={mode}>
@@ -246,16 +247,11 @@ export default function SoundCard({ sounds, labels, closing }) {
           )}
         </span>
         <span className="smp-sounds-play-text">
-          <b>{mode === "playing" ? labels.listening : labels.listen}</b>
-          <small>
-            {mode === "playing"
-              ? labels.stop
-              : `${sounds.length} ${sounds.length > 1 ? labels.voices : labels.voice}`}
-          </small>
+          <b>{mode === "playing" ? labels.pause : labels.listen}</b>
         </span>
       </button>
 
-      <p className="smp-sounds-hint" aria-live="polite">{hint}</p>
+      {hint && <p className="smp-sounds-hint" aria-live="polite">{hint}</p>}
 
       <ul className="smp-sounds-rail">
         {sounds.map((sound) => {
@@ -334,7 +330,7 @@ export default function SoundCard({ sounds, labels, closing }) {
           );
         })}
       </ul>
-      {mode === "playing" && voices === 0 && <p className="smp-sounds-hint">{labels.allSilenced}</p>}
+      {mode === "playing" && voices === 0 && sounds.length > 1 && <p className="smp-sounds-hint">{labels.allSilenced}</p>}
     </section>
   );
 }

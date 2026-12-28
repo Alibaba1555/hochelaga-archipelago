@@ -29,7 +29,7 @@ export function landmarkPads(atlas) {
     const [x, z] = xy(p.ll)
     if (p.kind === 'port') out.push({ at: [x + .4 * Math.sin(1.1), z + .4 * Math.cos(1.1)], r: .92 })
     else if (p.kind === 'marcotte') out.push({ at: [x, z], r: .52 })
-    else if (p.kind === 'centrale') out.push({ at: [-.205, -7.248], r: .16 })
+    else if (p.kind === 'centrale') out.push({ at: [-.6696, -7.8244], r: .16 }) // FLIGHT.stationSite.house
     else if (p.kind === 'biosphere') out.push({ at: [x, z], r: .16 })
   }
   return out

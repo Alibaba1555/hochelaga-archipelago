@@ -67,8 +67,6 @@ const CHANGES = {
   ],
   "src/components/stylizedMapPreview/folioContent.js": [
     ["`/api/images/${record.decorationImageID}`", "photoSrc(record.decorationImageID)"],
-    // "St. Lawrence" is not the end of a sentence.
-    ["first.match(/^(.{40,}?[.!?…])\\s+(.+)$/s)", "first.match(/^(.{39,}?(?:[^t]|[^S]t)[.!?…])\\s+(.+)$/s)"],
   ],
   "src/components/credits/creditsData.js": [
     ["// The credits come only from the server (GET /api/credits, edited on the\n// admin page, Credits tab). No file to fall back on: if the server cannot\n// answer, the page says so, so an old list is never shown as current.\n",

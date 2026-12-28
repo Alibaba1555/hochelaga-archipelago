@@ -1174,7 +1174,26 @@ function measure(text, font) {
 export const CARD_STYLES = ['card', 'tag', 'postcard', 'notebook', 'chart'];
 const CARD_TINTS = ['#f7f2e6', '#f4e8d2', '#e9eef0', '#f4e6e2', '#eaf0e1'];
 const PEGS = [COLOURS.wood, COLOURS.wood, '#b5483a', '#3f6f8f', '#4f7a5f', '#d9b04a'];
+// A sentence is broken into lines of about this width (Dec 27).
+const PROSE = { size: 0.36, lead: 0.44, width: 4.7 };
+function proseLines(text) {
+  const font = `${PROSE.size * 100}px ${NAME_FONT}`, lines = [];
+  // As few lines as fit, then as even as possible.
+  const count = Math.max(1, Math.ceil(measure(text, font) / 100 / PROSE.width));
+  const target = measure(text, font) / 100 / count;
+  for (const word of text.split(' ')) {
+    const line = lines.length ? `${lines.at(-1)} ${word}` : word;
+    const wide = measure(line, font) / 100;
+    if (!lines.length) lines.push(word);
+    else if (wide <= target * 1.08 || (lines.length === count && wide <= PROSE.width * 1.15)) lines[lines.length - 1] = line;
+    else lines.push(word);
+  }
+  return { lines, width: Math.max(...lines.map((line) => measure(line, font) / 100)) };
+}
 export function card(name, role, style = 0, seed = 1) {
+  // No name, only a text: a sentence written on the card (Dec 27, the land
+  // acknowledgement).
+  const prose = !name && role ? proseLines(role) : null;
   const kind = CARD_STYLES[style % CARD_STYLES.length];
   const r = seeded(seed);
   const tint = CARD_TINTS[Math.floor(r() * CARD_TINTS.length)];
@@ -1185,8 +1204,8 @@ export function card(name, role, style = 0, seed = 1) {
   const nameW = measure(name, nameFont.replace('{s}', `${nameSize * 100}px`)) / 100;
   const roleW = role ? measure(role, `italic 500 32px ${ROLE_FONT}`) / 100 : 0;
   const pad = kind === 'tag' ? 1.0 : kind === 'postcard' ? 1.25 : 0.6;
-  const w = Math.max(1.8, nameW, roleW) + pad;
-  const h = (role ? 1.25 : 0.95) + (kind === 'postcard' ? 0.15 : 0);
+  const w = Math.max(1.8, prose ? prose.width : Math.max(nameW, roleW)) + pad;
+  const h = prose ? prose.lines.length * PROSE.lead + 0.55 : (role ? 1.25 : 0.95) + (kind === 'postcard' ? 0.15 : 0);
   const top = 0.32, tilt = (r() - 0.5) * 0.03;
   const textX = kind === 'tag' ? (w + 0.5) / 2 : kind === 'postcard' ? (w - 0.6) / 2 + 0.05 : w / 2;
   const nameBase = top + (role ? 0.62 : 0.66) + (kind === 'postcard' ? 0.08 : 0);
@@ -1240,9 +1259,13 @@ export function card(name, role, style = 0, seed = 1) {
     ctx.fillStyle = hand ? '#2f3a55' : COLOURS.ink;
     ctx.textAlign = 'center';
     ctx.textBaseline = 'alphabetic';
+    if (prose) {
+      ctx.font = `${PROSE.size * PX}px ${NAME_FONT}`;
+      prose.lines.forEach((line, i) => ctx.fillText(line, tx * PX, (top + 0.62 + i * PROSE.lead) * PX));
+    }
     ctx.font = nameFont.replace('{s}', `${nameSize * PX}px`);
-    ctx.fillText(name, tx * PX, (top + (role ? 0.62 : 0.66) + (kind === 'postcard' ? 0.08 : 0)) * PX);
-    if (role) {
+    if (!prose) ctx.fillText(name, tx * PX, (top + (role ? 0.62 : 0.66) + (kind === 'postcard' ? 0.08 : 0)) * PX);
+    if (role && !prose) {
       ctx.fillStyle = hand ? '#4a5470' : '#6a5b49';
       ctx.font = `italic 500 ${0.32 * PX}px ${ROLE_FONT}`;
       ctx.fillText(role, tx * PX, (top + 1.0 + (kind === 'postcard' ? 0.1 : 0)) * PX);
@@ -2134,7 +2157,7 @@ export function logWater(colour) {
 // painted wood with its dentil cornice and pilasters, a tall window of white
 // frames with BAGEL painted on the glass in golden letters edged in blue,
 // sacks of flour stacked inside, a flower box under it, a white light-box
-// sign hanging over the door (a hot bagel, BOULANGERIE), a green awning by
+// sign hanging over the door (a hot bagel), a green awning by
 // the door, two floors of brick flats above. Only "BAGEL" is written: the
 // shop's name and its mascot are its own. Beside it stands a little bagel
 // of our own who waves (bagelBuddy, bagelArm; the scene moves the arm).
@@ -2206,8 +2229,6 @@ export function bagelShop() {
     const tx = (gx + gw / 2) * PX, ty = (gy + gh * 0.52) * PX;
     ctx.strokeStyle = '#2b5ba6'; ctx.lineWidth = 0.11 * PX; ctx.strokeText('BAGEL', tx, ty);
     ctx.fillStyle = '#f4b54c'; ctx.fillText('BAGEL', tx, ty);
-    ctx.font = `700 ${0.2 * PX}px 'IM Fell English', Georgia, serif`;
-    ctx.lineWidth = 0.04 * PX; ctx.strokeText('BOULANGERIE', tx, ty - 0.55 * PX); ctx.fillText('BOULANGERIE', tx, ty - 0.55 * PX);
     ctx.restore();
     // The flower box under the window, on a stone base.
     rect(ctx, wx, wb, ww, 0.75, '#9e978a');
@@ -2249,11 +2270,9 @@ export function bagelShop() {
     ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.fillStyle = '#2b5ba6'; ctx.font = `700 italic ${0.2 * PX}px 'Helvetica Neue', Arial, sans-serif`;
     ctx.fillText('BAGELS', (bxL + bw / 2) * PX, (bxT + 0.17) * PX);
-    ctx.fillStyle = '#e0662e'; ctx.font = `700 ${0.15 * PX}px 'Helvetica Neue', Arial, sans-serif`;
-    ctx.fillText('BOULANGERIE', (bxL + bw / 2) * PX, (bxT + bh - 0.14) * PX);
     ctx.restore();
     // A hot bagel in the middle of the sign.
-    const cx = bxL + bw / 2, cy = bxT + 0.5;
+    const cx = bxL + bw / 2, cy = bxT + 0.61;
     ctx.fillStyle = '#c9a477'; ctx.beginPath(); ctx.arc(cx, cy, 0.23, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#e8c798'; ctx.beginPath(); ctx.arc(cx - 0.03, cy - 0.03, 0.17, 0, Math.PI * 2); ctx.fill();
     ctx.fillStyle = '#f7f4ec'; ctx.beginPath(); ctx.arc(cx, cy, 0.08, 0, Math.PI * 2); ctx.fill();
@@ -2629,7 +2648,7 @@ export function friendshipCentre() {
     ctx.setTransform(1, 0, 0, 1, 0, 0);
     ctx.fillStyle = '#2f4f6e'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle';
     ctx.font = `bold ${0.24 * PX}px Helvetica, Arial, sans-serif`;
-    ctx.fillText('Super marché', (nx + nw / 2) * PX, (6.42) * PX);
+    ctx.fillText('Supermarché', (nx + nw / 2) * PX, (6.42) * PX);
     ctx.restore();
     rect(ctx, nx + 0.3, 6.8, nw - 1.3, 1.5, COLOURS.glass);
     rect(ctx, w - 0.85, 6.75, 0.6, 1.6, '#4b4338');

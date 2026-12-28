@@ -82,9 +82,11 @@ export function focusBand(t,view,atlas){
   let band=.55,half=.2
   for(const p of atlas.places){
     const [begin,dt]=F.landmarks[p.kind],a=begin+.78*dt
+    const n=NAMES.find(n=>n.kind===p.kind),lens=CRAFT_LOOK&&n?.lens
+    const hold=lens?lens.hold:0
     let k=CRAFT_LOOK&&p.kind==='cartier'
       ?bridgePull(t)*(1-ramp(15.94,16.46,t))
-      :ramp(a-1.4,a-(CRAFT_LOOK ? .15:.4),t)*(1-ramp(a+1.2,a+2,t))
+      :ramp(a-1.4,a-(CRAFT_LOOK ? .15:.4),t)*(1-ramp(a+1.2+hold,a+2+hold,t))
     if(!k)continue
     const [px,pz]=xy(p.ll)
     const [,b,d]=view.project(px,.127,pz)
@@ -101,7 +103,10 @@ export function focusBand(t,view,atlas){
         hi=Math.max(hi,on(1-view.project(px,ground+height,pz)[1]))
       }
     }
-    const n=NAMES.find(n=>n.kind===p.kind)
+    if(lens){
+      const [,foot,fd]=view.project(lens.spot[0],.02,lens.spot[1])
+      if(fd>.14)lo=Math.min(lo,on(1-foot-.05))
+    }
     if(n){
       const [,nb,nd]=view.project(n.spot[0],.17,n.spot[1])
       if(nd>.14){lo=Math.min(lo,on(1-nb-.04));hi=Math.max(hi,on(1-nb+.06))}

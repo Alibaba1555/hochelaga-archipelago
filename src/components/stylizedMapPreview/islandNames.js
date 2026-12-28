@@ -14,9 +14,9 @@
 //   Island, Sainte-Thérèse Island, Charron Island, Dorval Island, Dowker
 //   Island, Heron Island (Île aux Hérons) and Goat Island (Île aux Chèvres,
 //   named with Heron Island in "Heron Island (Quebec)" and "Des Rapides Park").
-// Île Deslauriers is "Seagull Island" in English: the name this project uses
-// for it (its folio already says "known as Seagull Island"). English sources
-// call it Île Deslauriers or Deslauriers Island.
+// Île Deslauriers keeps its name in English too (Dec 27, Liz). It was
+// "Seagull Island" on the map before; its folio still says "known as
+// Seagull Island" (folioSample.js).
 //
 // A first version (same day) made "<name> Island" out of every "Île <name>"
 // (Annexe Island, Bourdon Island...). Those names are not used by anyone, so
@@ -34,7 +34,6 @@ const ENGLISH = {
   'Île Dowker': 'Dowker Island',
   'Île aux Hérons': 'Heron Island',
   'Goat Island': 'Goat Island',
-  'Île Deslauriers': 'Seagull Island',
 };
 
 // French names, by projectName, where the projectName is not the official

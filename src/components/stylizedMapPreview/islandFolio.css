@@ -220,7 +220,8 @@
   --folio-accent: #884d37;
   --folio-rule: #a39270;
   font-variant-numeric: oldstyle-nums;
-  hyphens: auto;
+  /* No words cut at the end of a line ("his-tory", Dec 27, Liz). Was: auto. */
+  hyphens: manual;
 }
 
 /* Top bar: atlas name, language switch, close. */

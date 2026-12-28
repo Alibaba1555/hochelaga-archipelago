@@ -1,32 +1,32 @@
 {
   "page": {
     "eyebrow": {
-      "fr": "Rencontres documentaires dans l’archipel",
-      "en": "Documentary encounters in the archipelago"
+      "fr": "",
+      "en": ""
     },
     "title": {
-      "fr": "Archipel\nd’Hochelaga",
-      "en": "Hochelaga\nArchipelago"
+      "fr": "Rencontres dans\nl’archipel d’Hochelaga",
+      "en": "Encounters in the\nHochelaga Archipelago"
     },
     "intro": {
-      "fr": "Découvrez les personnes derrière\nce voyage à travers les îles.",
-      "en": "Meet the people behind\nthis journey through the islands."
+      "fr": "Découvrez l’équipe de création\nderrière cette carte immersive",
+      "en": "Meet the creatives behind\nthis immersive map"
     },
     "follow": {
       "fr": "Suivre le courant",
       "en": "Follow the current"
     },
     "endingLabel": {
-      "fr": "La rivière continue",
-      "en": "The river carries on"
+      "fr": "Une rivière vivante",
+      "en": "A living river"
     },
     "endingTitle": {
-      "fr": "Un lieu",
-      "en": "A changing"
+      "fr": "Un lieu en transformation",
+      "en": "A changing place"
     },
     "endingEm": {
-      "fr": "en transformation.",
-      "en": "place."
+      "fr": "",
+      "en": ""
     },
     "thanks": {
       "fr": "Nous vous invitons à visiter les îles et à tisser de nouveaux liens avec cet archipel fluvial nordique, dynamique et vivant.",
@@ -52,8 +52,8 @@
         "en": "In collaboration with"
       },
       "title": {
-        "fr": "Production.",
-        "en": "Production."
+        "fr": "Production",
+        "en": "Production"
       },
       "note": {
         "fr": "Des histoires, des îles et les liens entre elles.",
@@ -75,8 +75,8 @@
         "en": "Design & development"
       },
       "title": {
-        "fr": "Les cartographes.",
-        "en": "The map makers."
+        "fr": "Les cartographes",
+        "en": "The map makers"
       },
       "note": {
         "fr": "",
@@ -126,8 +126,8 @@
         "en": "Land acknowledgement"
       },
       "title": {
-        "fr": "Là où les courants se rencontrent.",
-        "en": "Where the currents meet."
+        "fr": "Là où les courants se rencontrent",
+        "en": "Where the currents meet"
       },
       "note": {
         "fr": "« Hochelaga » serait une adaptation française d’un mot autochtone : osheaga (grands rapides) ou osekare (barrage de castor).",
@@ -136,17 +136,17 @@
       "people": [
         {
           "role": {
-            "fr": "En reconnaissance de leur gardiennage",
-            "en": "With thanks for their stewardship"
+            "fr": "La Nation Kanien’kehá:ka est reconnue comme gardienne des terres et des eaux de cet archipel.",
+            "en": "The Kanien’kehá:ka Nation is recognized as the custodians of the lands and waters of this archipelago."
           },
-          "name": "Haudenosaunee"
+          "name": ""
         },
         {
           "role": {
-            "fr": "En reconnaissance de leur gardiennage",
-            "en": "With thanks for their stewardship"
+            "fr": "Tiohtià:ke/Montréal est historiquement connu comme un lieu de rassemblement pour de nombreuses Premières Nations.",
+            "en": "Tiohtià:ke/Montréal is historically known as a gathering place for many First Nations."
           },
-          "name": "Anishinaabeg"
+          "name": ""
         }
       ]
     },
@@ -156,8 +156,8 @@
         "en": "Special thanks"
       },
       "title": {
-        "fr": "Un peu d’aide à terre.",
-        "en": "A little help ashore."
+        "fr": "Un peu d’aide à terre",
+        "en": "A little help ashore"
       },
       "note": {
         "fr": "",

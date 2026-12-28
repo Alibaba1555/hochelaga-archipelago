@@ -90,10 +90,10 @@ export const landmarks = [
   { id: 'laval-est', symbol: 'suburb', at: [-73.65,45.625], size: 8, reveal: 1.6, focus: false, eras: ['today'] },
   // Dec 15 (Liz's notes): the infrastructure of the archipelago today.
   // Positions from textureGenerate/placeLandmarks.py. The generating station
-  // stands at the Montréal end of its dam, half over the water as the real
-  // powerhouse does, so the dam runs into its wall (the dam: bridges below).
-  // Placed by hand (Dec 15); placeLandmarks.py had put it 2.4 units inland.
-  { id: 'centrale-rdp', symbol: 'powerstation', at: [-73.65151,45.58512], size: 5.5, reveal: 1.6, focus: false, eras: ['today'] },
+  // stands at the Laval end of its dam, on the north shore (Dec 27, Liz), so
+  // the dam runs into its wall (the dam: bridges below). Placed by hand.
+  // Before: at the Montréal end, at: [-73.65151,45.58512].
+  { id: 'centrale-rdp', symbol: 'powerstation', at: [-73.65972,45.5902], size: 5.5, reveal: 1.6, focus: false, eras: ['today'] },
   { id: 'jean-r-marcotte', symbol: 'wastewater', at: [-73.5108,45.6735], size: 5.5, reveal: 1.6, focus: false, eras: ['today'] },
   { id: 'raffinerie', symbol: 'refinery', at: [-73.513,45.64], size: 5.5, reveal: 1.6, focus: false, eras: ['today'] },
   { id: 'port', symbol: 'containerport', at: [-73.5265,45.5655], size: 5.5, reveal: 1.6, focus: false, eras: ['today'] },
@@ -120,6 +120,13 @@ export const bridges = [
     [[-73.50476, 45.46792], [-73.50314, 45.46779]],
     [[-73.50282, 45.46776], [-73.49753, 45.46732]],
   ] },
+  // Added Dec 27 (Liz). A line through the bridge's points on Wikipedia and
+  // Structurae (45.417, -73.655 and 45.41792, -73.65462) from LaSalle to
+  // Kahnawà:ke, over the river and the Seaway in one piece (the dike between
+  // them has no drawn outline to cover).
+  { id: 'honore-mercier', name: 'Pont Honoré-Mercier', reveal: 1.6, eras: ['today'], segments: [
+    [[-73.652, 45.4207], [-73.6547, 45.4174], [-73.65905, 45.4093]],
+  ] },
   // Added Dec 15: the Rivière-des-Prairies dam (1930), drawn like a bridge but
   // heavier, shore to shore through the generating station's point (Wikipedia
   // 45.58806, -73.65583), square to the river. Downstream (north-east) side: -1.
@@ -129,7 +136,7 @@ export const bridges = [
   { id: 'ecluse-saint-lambert', name: 'Écluse de Saint-Lambert', kind: 'lock', reveal: 1.6, eras: ['today'], segments: [
     [[-73.51776, 45.49561], [-73.51682, 45.49242]],
   ] },
-  { id: 'barrage-rdp', name: 'Barrage de la Rivière-des-Prairies', kind: 'dam', downstream: -1, abutments: [true, false], reveal: 1.6, eras: ['today'], segments: [
+  { id: 'barrage-rdp', name: 'Barrage de la Rivière-des-Prairies', kind: 'dam', downstream: -1, abutments: [false, true], reveal: 1.6, eras: ['today'], segments: [
     [[-73.65755, 45.59032], [-73.65368, 45.58523]],
   ] },
 ];
@@ -168,11 +175,15 @@ export const landNames = [
     ['Habitat 67', [-73.54624,45.48989], 2.6, ['today']],
     ['Tour de l’Horloge', [-73.55932,45.51381], 2.6, ['today']],
     ['Aéroport Montréal-Trudeau', [-73.7408,45.46944], 2.6, ['today']],
-    ['Centrale de la Rivière-des-Prairies', [-73.63053,45.586], 2.6, ['today']],
+    ['Centrale de la Rivière-des-Prairies', [-73.6807,45.5911], 2.6, ['today']],
     ['Station Jean-R.-Marcotte', [-73.5108,45.67261], 2.6, ['today']],
     ['Raffinerie de Montréal-Est', [-73.513,45.63911], 2.6, ['today']],
     ['Port de Montréal', [-73.5265,45.56853], 2.6, ['today']],
     ['Voie maritime du Saint-Laurent', [-73.49365,45.50074], 2.6, ['today']],
+    // The bridges' names (Dec 27): Liz asked for the Victoria Bridge, which was
+    // on the map without its name.
+    ['Pont Jacques-Cartier', [-73.5562,45.5222], 2.6, ['today']],
+    ['Pont Honoré-Mercier', [-73.666,45.4188], 2.6, ['today']],
   ].map(([name, [lon, lat], reveal, eras = ['nf', 'today'], direction, spacing = .00035]) => {
     // 'up': the name runs up the map, along a narrow north-south island.
     if (direction === 'up') {
@@ -186,6 +197,11 @@ export const landNames = [
     return { name, tier: 3, reveal, size: .95, focus: false, eras,
       points: [[lon - half, lat + .00025], [lon, lat - .00025], [lon + half, lat + .00025]] };
   }),
+  // These two run along their bridge, in the water just above it (Dec 27).
+  { name: 'Pont Victoria', tier: 3, reveal: 2.6, size: .95, focus: false, eras: ['today'],
+    points: [[-73.53712,45.49103],[-73.53125,45.493],[-73.52537,45.49497]] },
+  { name: 'Pont Samuel-De Champlain', tier: 3, reveal: 2.6, size: .95, focus: false, eras: ['today'],
+    points: [[-73.52959,45.47177],[-73.51887,45.47088],[-73.50815,45.46999]] },
   // Pointe-du-Moulin keeps its original place in the water east of the point
   // (fully in the water and clear of the windmill; checked like the others).
   { name: 'Pointe-du-Moulin', tier: 3, reveal: 3, size: .95, focus: false, eras: ['nf', 'today'],

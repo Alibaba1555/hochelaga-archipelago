@@ -287,18 +287,44 @@
 .smp-key { cursor: pointer; outline: none; }
 .smp-key-face { fill: #e2dbc7; stroke: #4b4338; stroke-width: .35; stroke-opacity: .7; transition: fill 120ms ease; }
 .smp-key-label { font-size: 7.2px; fill: #3b3127; text-anchor: middle; dominant-baseline: central; pointer-events: none; transition: fill 120ms ease; }
-.smp-key--back .smp-key-label, .smp-key--close .smp-key-label { font-family: Georgia, serif; font-size: 6.4px; }
+.smp-key--back .smp-key-label, .smp-key--close .smp-key-label { font-family: Georgia, serif; font-size: 7.8px; }
+/* A small radial lift exposes the edge of the action keys, like engraved keycaps. */
+.smp-keyboard {
+  --smp-action-key-lift: 1.9px; /* Dial units; scales with the compass. */
+  --smp-action-key-duration: 220ms;
+  --smp-action-key-edge: #a69a82;
+  --smp-action-key-ink: #824d38;
+  --smp-action-key-hover-ink: #633b2c;
+}
+.smp-key-base { fill: var(--smp-action-key-edge); stroke: #4b4338; stroke-width: .45; stroke-opacity: .8; }
+.smp-key--back .smp-key-cap, .smp-key--close .smp-key-cap {
+  transform: translate(0, 0);
+  transition: transform var(--smp-action-key-duration) cubic-bezier(.22, .7, .3, 1);
+}
+.smp-key.is-raised .smp-key-cap {
+  transform: translate(calc(var(--key-radial-x) * var(--smp-action-key-lift)), calc(var(--key-radial-y) * var(--smp-action-key-lift)));
+}
+.smp-key.is-raised.is-pressed .smp-key-cap, .smp-key.is-raised:active .smp-key-cap {
+  transform: translate(0, 0);
+  transition-duration: 100ms;
+}
 .smp-key:hover .smp-key-face { fill: #ede6d3; }
 .smp-key:hover .smp-key-label { fill: #824d38; }
 .smp-key:focus-visible .smp-key-face { stroke: #824d38; stroke-width: .9; stroke-opacity: 1; }
 /* Pressed: the key goes down into its track. */
 .smp-key.is-pressed .smp-key-face, .smp-key:active .smp-key-face { fill: #bdb39b; }
 .smp-key.is-pressed .smp-key-label, .smp-key:active .smp-key-label { fill: #824d38; }
+/* Highlight the raised actions; an empty delete key keeps the normal paper face. */
+.smp-key.is-raised .smp-key-face { stroke-width: .5; stroke-opacity: .9; }
+.smp-key.is-raised .smp-key-label { fill: var(--smp-action-key-ink); }
+.smp-key.is-raised:hover .smp-key-label { fill: var(--smp-action-key-hover-ink); }
+.smp-key.is-raised:focus-visible .smp-key-face { stroke: var(--smp-action-key-ink); stroke-width: .9; }
 /* The era pointer is under the keyboard while it is out. */
 .smp-dial-pointer { transition: opacity 200ms ease; }
 .is-searching .smp-dial-pointer { opacity: 0; }
 @media (prefers-reduced-motion: reduce) {
   .smp-key-track, .is-searching .smp-key-track, .smp-search-ticks { transition: none; }
+  .smp-key--back .smp-key-cap, .smp-key--close .smp-key-cap { transition: none; }
   .smp-tape, .smp-printer-hammer.is-striking, .smp-dial-rose, .smp-search-face, .smp-search-plate { transition: none !important; animation: none; }
 }
 /* The language plate on the neatline steps aside while the keyboard is out

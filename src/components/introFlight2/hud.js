@@ -65,7 +65,8 @@ export function drawInk(ctx,cam,atlas,plan,t,W,H,phone=false,lang='en'){
     // Clearer lines (Dec 17): wider, with a dark casing and a paper halo
     // under the colour, so even the teal ones read over the blue water.
     // Was: a .61 halo and the colour at the group's opacity, 1.5x thinner.
-    const style=atlas.styles[e.group],col=style.color,pen=1.5*width*(.44+.23*style.width)
+    // Thinner again (Dec 27, Liz): the pen was 1.5, its edges 5 and 2.8 px.
+    const style=atlas.styles[e.group],col=style.color,pen=.95*width*(.44+.23*style.width)
     // A wet edge expands behind the nib and dries into the final line.
     const wet=CRAFT_LOOK?1-ramp(e.end,e.end+.86,t):0
     if(wet>0){
@@ -75,8 +76,8 @@ export function drawInk(ctx,cam,atlas,plan,t,W,H,phone=false,lang='en'){
       ctx.stroke()
     }
     // All solid (Dec 17: the dashed ones were hard to read).
-    ctx.strokeStyle='#2a2017';ctx.lineWidth=pen+5;ctx.globalAlpha=.42*inkAlpha;ctx.stroke()
-    ctx.strokeStyle='#fbefcc';ctx.lineWidth=pen+2.8;ctx.globalAlpha=.92*inkAlpha;ctx.stroke()
+    ctx.strokeStyle='#2a2017';ctx.lineWidth=pen+3.1;ctx.globalAlpha=.42*inkAlpha;ctx.stroke()
+    ctx.strokeStyle='#fbefcc';ctx.lineWidth=pen+1.8;ctx.globalAlpha=.92*inkAlpha;ctx.stroke()
     ctx.strokeStyle=col;ctx.lineWidth=pen;ctx.globalAlpha=Math.min(1,style.opacity+.15)*inkAlpha;ctx.stroke()
     if(fresh?.length){
       ctx.lineCap='butt'

@@ -397,7 +397,7 @@ export function paperModels(atlas,phone=false){
     }
     if(kind==='centrale'){
       // Centrale de la Rivière-des-Prairies and its dam (Dec 19): the
-      // powerhouse at the Montréal end, half over the water, and the dam
+      // powerhouse at the Laval end (Dec 27), partly over the water, and the dam
       // running from its wall across the river (the same line as the main
       // map's dam: 45.59032, -73.65755 to 45.58523, -73.65368). Local x runs
       // along the dam; downstream (north-east) is -z.

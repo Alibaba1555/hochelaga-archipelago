@@ -73,7 +73,9 @@ export const FLIGHT={
     marcotte:24.5,centrale:28.65},
   fold:1.15,
   // Model space placement in the narrow channel on the printed chart.
-  stationSite:{yaw:-1.083,mid:[-.4373,-7.5362],house:[-.205,-7.248]},
+  // The powerhouse is at the Laval end of the dam, on the north shore (Dec 27,
+  // Liz). It was at the Montréal end before: house:[-.205,-7.248].
+  stationSite:{yaw:-1.083,mid:[-.4373,-7.5362],house:[-.6696,-7.8244]},
   lockSite:{x:10.184,z:2.09,yaw:.235,scale:.68},
   level:[10.47,11.18],gates:[11.08,11.58],lift:[10.73,11.48],ship:[11.29,12.83],hills:[4.1,8.2],
   // Wait for the dam to settle before drawing over the river.
